@@ -1,0 +1,69 @@
+{
+  "data": {
+    "name": "SAZÓN DIGITAL",
+    "phone": "+51 987 654 321",
+    "address": "Av. Principal 123, Lima Metropolitana",
+    "geo": {
+      "lat": -12.0464,
+      "lng": -77.0428
+    },
+    "whatsapp": {
+      "message_template": "Hola, quisiera ordenar:",
+      "contacts": [
+        {
+          "id": "pedidos",
+          "label": "Pedidos",
+          "country_code": "51",
+          "number": "987654321",
+          "description": "Atención y pedidos por delivery",
+          "role": "orders",
+          "is_primary": true,
+          "enabled": true,
+          "message_template": null
+        }
+      ]
+    },
+    "timezone": "America/Lima",
+    "currency": "PEN",
+    "language": "es",
+    "delivery": {
+      "enabled": true,
+      "fee": 5,
+      "charge_delivery": true,
+      "zones": []
+    },
+    "payment_methods": [
+      "efectivo",
+      "yape"
+    ],
+    "max_order_quantity": 20,
+    "social_media": {
+      "tiktok": null,
+      "facebook": "https://www.facebook.com/",
+      "instagram": "https://www.instagram.com/"
+    },
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=-12.0464,-77.0428",
+    "strict_schedule": true,
+    "business_hours": {
+      "mon": { "isOpen": true, "open": "11:00", "close": "22:30" },
+      "tue": { "isOpen": true, "open": "11:00", "close": "22:30" },
+      "wed": { "isOpen": true, "open": "11:00", "close": "22:30" },
+      "thu": { "isOpen": true, "open": "11:00", "close": "22:30" },
+      "fri": { "isOpen": true, "open": "11:00", "close": "22:30" },
+      "sat": { "isOpen": true, "open": "10:00", "close": "22:30" },
+      "sun": { "isOpen": true, "open": "11:00", "close": "22:30" }
+    },
+    "tags": [],
+    "seo": {
+      "site_name": "SAZÓN DIGITAL",
+      "title": "Sazón Digital — Tu carta digital en línea",
+      "description": "Tu carta digital en línea: menú, combos, promociones y reservas.",
+      "keywords": [
+        "sushi lima",
+        "delivery sushi",
+        "carta digital"
+      ],
+      "og_image": null
+    }
+  }
+}

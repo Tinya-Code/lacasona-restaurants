@@ -1,0 +1,81 @@
+---
+/**
+ * BlockPromotions — slider of promotion cards with its own section title.
+ *
+ * Props:
+ * - `promotions`  — promotions rendered inside the slider (required, defaults to `[]`)
+ * - `canOrder`    — forwarded to each card (page-loaded ordering flag)
+ * - `title`       — section heading (default `'Promociones'`)
+ * - `description` — section sub-text (default `'Aprovecha nuestras ofertas especiales'`)
+ *
+ * There is no per-promotion design slot anymore; the promotion's own `card`
+ * key declares its design (see `PROMOTION_CARD_REGISTRY` / `registry.ts`),
+ * with the default design as fallback.
+ *
+ * Promotion cards expose `data-promotion` / `data-product` payloads; the page
+ * dispatches the bubbling `add-to-cart` and `product-click` CustomEvents for
+ * them (see `src/pages/index.astro`).
+ */
+import TemplatePromotionCard from '../cards/template-promotion-card.astro';
+import TemplateSectionTitle from '../template-section-title.astro';
+import Slider from '../../ui/slider.astro';
+import { CARD_GAPS, DESKTOP_COLS, MOBILE_COLS } from './layout-presets';
+import type { OfferSectionConfig, Promotion, PromotionCardDesign } from '../../types/menu';
+
+interface Props {
+  promotions?: Promotion[];
+  canOrder?: boolean;
+  title?: string;
+  description?: string;
+  cardDesign?: PromotionCardDesign;
+  sectionConfig?: OfferSectionConfig;
+}
+
+const {
+  promotions = [],
+  canOrder = true,
+  title = 'Promociones',
+  description = 'Aprovecha nuestras ofertas especiales',
+  cardDesign,
+  sectionConfig,
+} = Astro.props;
+
+const isEnabled = sectionConfig?.enabled !== false;
+const resolvedTitle = sectionConfig?.title ?? title;
+const resolvedDescription = sectionConfig?.description ?? description;
+const layout = sectionConfig?.layout ?? 'slider';
+const showArrows = sectionConfig?.show_arrows ?? true;
+const mobileCols = sectionConfig?.cols_mobile ?? 1;
+const desktopCols = sectionConfig?.cols_desktop ?? 2;
+const gap = sectionConfig?.gap ?? 'md';
+const gridClass = [
+  'grid',
+  MOBILE_COLS[mobileCols] ?? MOBILE_COLS[1],
+  DESKTOP_COLS[desktopCols] ?? DESKTOP_COLS[2],
+  CARD_GAPS[gap] ?? CARD_GAPS.md,
+].join(' ');
+---
+
+{
+  isEnabled && promotions.length > 0 && (
+    <section class="relative py-12 px-8" data-offers-section="promotions">
+      <TemplateSectionTitle title={resolvedTitle} description={resolvedDescription} />
+
+      {layout === 'grid' ? (
+        <div class={gridClass}>
+          {promotions.map((promotion) => (
+            <div class="min-w-0 flex justify-center [&>[data-promotion-card]]:w-full [&>[data-promotion-card]]:max-w-[30rem]">
+              <TemplatePromotionCard promotion={promotion} canOrder={canOrder} cardDesign={cardDesign} />
+            </div>
+          ))}
+        </div>
+      ) : (
+        <Slider showArrows={showArrows}>
+          {promotions.map((promotion) => (
+            <TemplatePromotionCard promotion={promotion} canOrder={canOrder} cardDesign={cardDesign} />
+          ))}
+        </Slider>
+      )}
+    </section>
+  )
+}

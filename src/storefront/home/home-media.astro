@@ -1,0 +1,193 @@
+---
+/**
+ * Home — Media section (banners, flyers, videos).
+ *
+ * Renders a list of heterogeneous media items declared in
+ * `src/data/config/landing.json` under the `media` block.
+ * Delegates video rendering to the shared `../ui/video-player.astro`.
+ */
+import ArrowUpRight from '../icons/arrow-up-right.astro';
+import VideoPlayer from '../ui/video-player.astro';
+import {
+  resolveFromAssets,
+  ASPECTS,
+} from '../utils/video';
+
+const {
+  block,
+  items: fallbackItems = [],
+} = Astro.props;
+
+const rawItems = block?._items ?? block?.items ?? fallbackItems ?? [];
+const title = block?.title ?? 'Destacados';
+const badge = block?.badge ?? 'Novedades';
+
+const assetFiles = import.meta.glob('/src/assets/**/*.{jpg,jpeg,png,webp,avif}', {
+  eager: true,
+  query: '?url',
+  import: 'default',
+});
+
+const resolveFile = (path) => resolveFromAssets(path, assetFiles);
+
+const imageOf = (item) => {
+  const raw = item.image_url ?? item.image;
+  return raw ? (resolveFile(raw) ?? raw) : null;
+};
+
+const relFor = (target) => (target === '_blank' ? 'noopener noreferrer' : undefined);
+
+const items = rawItems
+  .filter((it) => it && it.enabled !== false && it.active !== false)
+  .filter((it) => {
+    if (it.type === 'video') return Boolean(it.video_id || it.src || it.video_url);
+    if (it.type === 'banner' || it.type === 'flyer') return Boolean(imageOf(it));
+    return false;
+  });
+
+if (items.length === 0) return;
+
+const COLS = { half: 2, third: 3 };
+const rows = [];
+let i = 0;
+while (i < items.length) {
+  const cur = items[i];
+  const cols = COLS[cur.layout];
+  if (cols) {
+    const group = [cur];
+    while (group.length < cols && items[i + group.length]?.layout === cur.layout) {
+      group.push(items[i + group.length]);
+    }
+    rows.push(group.length > 1 ? { cols: group.length, items: group } : { cols: 1, items: group });
+    i += group.length;
+  } else {
+    rows.push({ cols: 1, items: [cur] });
+    i++;
+  }
+}
+
+const gridClass = (cols) =>
+  cols === 3
+    ? 'grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5'
+    : cols === 2
+      ? 'grid grid-cols-1 md:grid-cols-2 gap-5'
+      : '';
+---
+
+{items.length > 0 && (
+  <section class="px-6 pb-16 sm:pb-24" id={block?.id ?? 'home-media'}>
+    <div class="max-w-5xl mx-auto space-y-8">
+      <div>
+        {badge && <p class="text-xs font-semibold text-primary uppercase tracking-widest mb-1">{badge}</p>}
+        <h2 class="text-3xl sm:text-4xl font-display text-white leading-tight">
+          {title}<span class="text-primary">.</span>
+        </h2>
+      </div>
+
+      <div class="space-y-5">
+        {rows.map((row) => {
+          const compact = row.cols > 1;
+          return (
+            <div class={gridClass(row.cols)}>
+              {row.items.map((item) => {
+                const img = imageOf(item);
+                const href = item.resolved_href ?? item.href;
+                const ctaHref = item.resolved_cta_href ?? item.cta_href;
+
+                return (
+                  <div data-media-item={item.id}>
+                    {item.type === 'banner' && (
+                      <div
+                        class:list={[
+                          'group relative rounded-2xl overflow-hidden border border-white/10 bg-surface/5 hover:border-primary/30 transition-all duration-300',
+                          compact ? 'hover:scale-[1.01]' : 'hover:scale-[1.005]',
+                        ]}
+                        style={`min-height:${item.min_height ?? (compact ? '180px' : '220px')}`}
+                      >
+                        <img
+                          src={img}
+                          alt={item.alt ?? item.title ?? ''}
+                          class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                          loading="lazy"
+                          decoding="async"
+                        />
+                        {(item.overlay || item.title || item.description || item.cta_label) && (
+                          <div
+                            class:list={[
+                              'absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent flex flex-col justify-end space-y-2',
+                              compact ? 'p-5' : 'p-6',
+                            ]}
+                          >
+                            {item.title && (
+                              <p class:list={['font-bold text-white leading-tight', compact ? 'text-lg' : 'text-2xl']}>
+                                {item.title}
+                              </p>
+                            )}
+                            {item.description && (
+                              <p
+                                class:list={[
+                                  'text-sm text-white/75 leading-relaxed',
+                                  compact ? 'line-clamp-2' : 'max-w-md',
+                                ]}
+                              >
+                                {item.description}
+                              </p>
+                            )}
+                            {item.cta_label && ctaHref && (
+                              <a
+                                href={ctaHref}
+                                target={item.cta_target ?? '_self'}
+                                rel={relFor(item.cta_target)}
+                                class:list={[
+                                  'inline-flex items-center gap-1.5 self-start bg-primary hover:bg-primary/90 text-white font-bold rounded-xl transition-colors',
+                                  compact ? 'px-4 py-2 text-xs' : 'px-5 py-2.5 text-sm mt-1',
+                                ]}
+                              >
+                                {item.cta_label}
+                                <ArrowUpRight class:list={['stroke-[2.5]', compact ? 'w-3.5 h-3.5' : 'w-4 h-4']} />
+                              </a>
+                            )}
+                          </div>
+                        )}
+                      </div>
+                    )}
+
+                    {item.type === 'flyer' && (() => {
+                      const flyerStyle = ASPECTS[item.aspect] ? `aspect-ratio:${ASPECTS[item.aspect]};` : undefined;
+                      const imgClass = flyerStyle ? 'w-full h-full object-cover' : 'w-full object-cover';
+                      return href ? (
+                        <a
+                          href={href}
+                          target={item.target ?? '_self'}
+                          rel={relFor(item.target)}
+                          class="group block rounded-2xl overflow-hidden border border-white/10 hover:border-primary/40 transition-all duration-300"
+                          style={flyerStyle}
+                        >
+                          <img
+                            src={img}
+                            alt={item.alt ?? ''}
+                            class={`${imgClass} group-hover:scale-[1.03] transition-transform duration-500`}
+                            loading="lazy"
+                            decoding="async"
+                          />
+                        </a>
+                      ) : (
+                        <div class="rounded-2xl overflow-hidden border border-white/10" style={flyerStyle}>
+                          <img src={img} alt={item.alt ?? ''} class={imgClass} loading="lazy" decoding="async" />
+                        </div>
+                      );
+                    })()}
+
+                    {item.type === 'video' && (
+                      <VideoPlayer item={item} variant="card" headingTag="h3" />
+                    )}
+                  </div>
+                );
+              })}
+            </div>
+          );
+        })}
+      </div>
+    </div>
+  </section>
+)}

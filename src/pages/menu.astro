@@ -1,0 +1,316 @@
+---
+/**
+ * Menu page (`src/pages/menu.astro`, route `/menu`) — the Astro port of Angular `src/app/page/menu`.
+ *
+ * Render order follows COMPONENT-ORDER.md §1.2:
+ *   category-nav → menu-page (shell) → cart-trigger → whatsapp-button →
+ *   sidebar-cart → product-detail (mounted hidden) → restaurant-closed-modal
+ *
+ * Data (F5): this page is the single orchestrator. It loads every payload
+ * (menu, restaurant settings + hours) in frontmatter and passes the resolved
+ * values to components as props — nothing under the domain packages fetches,
+ * neither at build time nor in the browser. v2 products embed their price
+ * range, so there is no `price-range` join anywhere anymore (proposal §2.2/§3).
+ *
+ * Assembly (F7): the page also composes the menu itself — combos and the
+ * seven explicit MenuBlock declarations (block-1 … block-7) with their
+ * decoration slots — and projects that content through the
+ * `menu-page` shell's slot. Construction order mirrors Angular
+ * `src/app/base-template/index.ts`. The few values the client
+ * scripts still need (hours, settings) ship as hidden JSON attributes
+ * rendered below and read back by the script.
+ *
+ * DESIGN WIRING: fully declarative. Each category in menu.json carries a
+ * `card` map (product-state → design key) and each combo carries a
+ * single `card` key; MenuBlock → Template*Card resolves them through
+ * `cards/registry.ts`. This page declares no card markup at all — no slots,
+ * no function children. To change a design, edit the data (or register a new
+ * key in the schema + registry).
+ *
+ * There is no `forkJoin`, no `isLoading` signal and no 800 ms `hidden`
+ * artefact: the page ships ready.
+ *
+ * The product dialog is static, so one pre-rendered instance per product
+ * (all `hidden`) is shipped in the page; the script below
+ * reveals the host matching the clicked card's id
+ * (`openDialog()` → `[data-product-detail-host="<id>"]`). Nothing is refilled
+ * from the `data-product` payload — the content is already in the markup.
+ *
+ * The script is also the single owner of the component event contract
+ * (`src/utils/events.ts`): delegated card clicks, `add-to-cart` → cart, and
+ * the dialog open/close listeners.
+ */
+import Layout from "../storefront/layout/Layout.astro";
+import MenuPage from "../storefront/layout/menu-page.astro";
+import CategoryNav from "../storefront/menu/category-nav.astro";
+import MenuBlock from "../storefront/menu/blocks/menu-block.astro";
+import BlockCombos from "../storefront/menu/blocks/block-combos.astro";
+import BlockPromotions from "../storefront/menu/blocks/block-promotions.astro";
+import { resolveOrderedBlockIds } from "../storefront/menu/blocks/layout-presets";
+import CartTrigger from "../storefront/commerce/cart/cart-trigger.astro";
+import WhatsAppButton from "../storefront/ui/whatsapp-button.astro";
+import WhatsAppContacts from "../storefront/ui/whatsapp-contacts.astro";
+import SidebarCart from "../storefront/commerce/cart/sidebar-cart.astro";
+import ProductDetail from "../storefront/menu/product-detail.astro";
+import RestaurantClosedModal from "../storefront/ui/restaurant-closed-modal.astro";
+import FlyerModal from "../storefront/ui/flyer-modal.astro";
+import ReviewModal from "../storefront/ui/review-modal.astro";
+import { loadStorefront } from "../storefront/services/index.js";
+import { WhatsApp } from "../storefront/utils/whatsapp.js";
+import type { MenuCategory, MenuProduct } from "../storefront/types/menu";
+
+/** Storefront payload loaded once at build time. */
+const {
+  blocks,
+  combos,
+  promotions,
+  theme,
+  restaurant,
+  settings,
+  rawHours,
+  businessHours,
+  googleMapsUrl,
+  flyers,
+  info: restaurantInfo,
+} = await loadStorefront();
+
+/** Ordering rules every card and dialog renders from. */
+const canOrder = settings?.delivery?.enabled ?? true;
+const maxOrderQuantity = settings?.max_order_quantity ?? 99;
+const strictSchedule = settings?.strict_schedule ?? true;
+const primaryWhatsapp = WhatsApp.getPrimaryContact(settings, { role: "orders" });
+const whatsappPhone = primaryWhatsapp?.e164Digits ?? "";
+const whatsappTemplate = primaryWhatsapp?.message_template ?? settings?.whatsapp?.message_template ?? null;
+const whatsappButtonHref = primaryWhatsapp
+  ? WhatsApp.linkForContact(primaryWhatsapp, whatsappTemplate ?? "Hola, me gustaría información")
+  : null;
+
+/** `allCategories` from `Menu.ngOnInit` — `{ category }` wrappers. */
+const allCategories: Array<{ category: MenuCategory }> = blocks.flatMap(
+  (block) => (block.categories ?? []).map((category) => ({ category })),
+);
+
+/** Every product, used to pick the dialog's template product. */
+const allProducts: MenuProduct[] = blocks.flatMap((block) =>
+  (block.categories ?? []).flatMap((category) => category.products ?? []),
+);
+
+/** One block's categories by id — each MenuBlock declaration renders one block. */
+const cats = (id: string) =>
+  blocks.find((block) => block?.id === id)?.categories ?? [];
+
+/** Fixed 7 ordered block IDs (`block-1` … `block-7`). */
+const orderedBlockIds = resolveOrderedBlockIds(blocks);
+
+/** The "updating the menu" state renders only when every list is empty. */
+const hasContent =
+  blocks.length > 0 || combos.length > 0 || promotions.length > 0;
+
+/**
+ * The hours attribute is omitted entirely when the schedule never arrived:
+ * `readBusinessHours()` then returns `null`, which `isOpenAt()` treats as
+ * "open" — the same semantics the old failed client-side fetch had.
+ */
+const hoursJson =
+  rawHours === undefined
+    ? null
+    : JSON.stringify(rawHours).replace(/</g, "\\u003c");
+---
+
+<Layout title="Menú" seo={settings?.seo ?? null} settings={settings}>
+  <div data-menu-page>
+    <CategoryNav categories={allCategories} />
+
+    <MenuPage
+      restaurant={restaurant}
+      settings={settings}
+      businessHours={businessHours}
+      background={theme.page.background}
+      theme={theme}
+    >
+      <div class:list={["h-full w-auto mx-2", hasContent && "py-12"]}>
+        <BlockPromotions
+          promotions={promotions}
+          canOrder={canOrder}
+          cardDesign={theme.cards?.promotion}
+          sectionConfig={theme.offers?.promotions}
+        />
+        <BlockCombos
+          combos={combos}
+          canOrder={canOrder}
+          cardDesign={theme.cards?.combo}
+          sectionConfig={theme.offers?.combos}
+        />
+
+        {orderedBlockIds.map((blockId) => (
+          <MenuBlock
+            blockId={blockId}
+            categories={cats(blockId)}
+            layoutConfig={theme.blocks?.[blockId]}
+            defaultLayout={theme.menu?.default_layout}
+            cardsConfig={theme.cards}
+            canOrder={canOrder}
+          />
+        ))}
+      </div>
+      {!hasContent && (
+        <div class="flex flex-col items-center justify-center py-20 text-white italic font-medium">
+          <p class="text-xl">Estamos actualizando nuestra carta...</p>
+          <p class="text-sm mt-2">Danos un momento para prepararte lo mejor.</p>
+        </div>
+      )}
+    </MenuPage>
+
+    <CartTrigger />
+
+    <WhatsAppButton
+      href={whatsappButtonHref}
+      phone={whatsappPhone}
+      message={whatsappTemplate}
+    />
+
+    <SidebarCart settings={settings} />
+
+    <!-- Product dialogs: one pre-rendered instance per product and promotion
+         (44 hosts), all hidden. On card click, openDialog() looks up the host
+         by id and unhides it — the dialog is never refilled client-side. -->
+    {allProducts.map((product) => (
+      <div data-product-detail-host={product.id} hidden>
+        <ProductDetail
+          product={product}
+          maxQuantity={maxOrderQuantity}
+          canOrder={canOrder}
+          whatsappPhone={whatsappPhone}
+        />
+      </div>
+    ))}
+    {promotions.map((promotion) => (
+      <div data-product-detail-host={promotion.id} hidden>
+        <ProductDetail
+          product={promotion}
+          maxQuantity={maxOrderQuantity}
+          canOrder={canOrder}
+          whatsappPhone={whatsappPhone}
+        />
+      </div>
+    ))}
+
+    <RestaurantClosedModal
+      businessHours={businessHours}
+      strictSchedule={strictSchedule}
+    />
+    <FlyerModal flyers={flyers} />
+    <WhatsAppContacts settings={settings} />
+    <ReviewModal
+      googleMapsUrl={googleMapsUrl}
+      restaurantName={restaurant?.name}
+      delaySeconds={120}
+    />
+  </div>
+
+  {hoursJson !== null && (
+    <div
+      id="business-hours-data"
+      data-business-hours={hoursJson}
+      data-strict-schedule={String(strictSchedule)}
+      hidden
+    />
+  )}
+
+  <script>
+    import { cartService } from "../storefront/services/cart.service.js";
+    import { readJson, readProduct } from "../storefront/utils/dom";
+
+    // ─── Product dialog ──────────────────────────────────────────────────────
+    // Every product has its own pre-rendered dialog in the DOM, hidden by
+    // default. On card click we just reveal the matching one by product ID.
+
+    let activeHost: HTMLElement | null = null;
+
+    const openDialog = (productId: string) => {
+      const host = document.querySelector<HTMLElement>(
+        `[data-product-detail-host="${productId}"]`,
+      );
+      if (!host) return;
+
+      // Reset the stepper to 1 every time the dialog opens.
+      const stepper = host.querySelector<HTMLElement>("[data-quantity]");
+      if (stepper) {
+        stepper.setAttribute("data-qty-value", "1");
+        const qtyLabel = stepper.querySelector<HTMLElement>("[data-qty-label]");
+        if (qtyLabel) qtyLabel.textContent = "1";
+        const dec = stepper.querySelector<HTMLButtonElement>("[data-qty-dec]");
+        const inc = stepper.querySelector<HTMLButtonElement>("[data-qty-inc]");
+        if (dec) dec.disabled = true;
+        if (inc) inc.disabled = false;
+      }
+
+      host.hidden = false;
+      activeHost = host;
+      document.documentElement.style.overflow = "hidden";
+    };
+
+    // ─── Direct click delegation ─────────────────────────────────────────────
+    document.addEventListener("click", (event) => {
+      const target = event.target instanceof Element ? event.target : null;
+      if (!target) return;
+
+      // 1. Add button click
+      const addButton = target.closest("[data-add-button]");
+      if (addButton) {
+        const templateCard = target.closest("[data-template-card]");
+        const comboCard = target.closest("[data-combo-card]");
+        const promotionCard = target.closest("[data-promotion-card]");
+
+        const proceed = () => {
+          if (templateCard) {
+            const product = readProduct(templateCard);
+            if (!product) return;
+            if (templateCard.getAttribute("data-has-range") === "true") {
+              openDialog(product.id);
+              return;
+            }
+            cartService.addItem(product, 1);
+            return;
+          }
+
+          if (comboCard) {
+            const combo = readJson<{
+              id: string;
+              name: string;
+              price: number;
+            } | null>(comboCard, "data-combo", null);
+            if (combo) cartService.addItem(combo, 1);
+            return;
+          }
+
+          if (promotionCard) {
+            const promotion = readJson<{
+              id: string;
+              name: string;
+              price: number;
+            } | null>(promotionCard, "data-promotion", null);
+            if (promotion) cartService.addItem(promotion, 1);
+          }
+        };
+
+        if (!cartService.guardBusinessHours(proceed)) return;
+        proceed();
+        return;
+      }
+
+      // 2. Card click (opens dialog)
+      const card = target.closest(
+        "[data-template-card], [data-promotion-card]",
+      );
+      if (card) {
+        if (target.closest("[data-toggle-description]")) return;
+        const product = readProduct(card);
+        if (product) openDialog(product.id);
+      }
+    });
+  </script>
+
+  <!-- Multi-contact WhatsApp picker (intercepts every wa.me anchor) -->
+  <WhatsAppContacts settings={settings} />
+</Layout>

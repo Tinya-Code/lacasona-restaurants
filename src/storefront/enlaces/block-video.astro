@@ -1,0 +1,13 @@
+---
+/**
+ * Block: video (`/enlaces`)
+ * Delegates player rendering and embed normalization to `../ui/video-player.astro`.
+ */
+import VideoPlayer from '../ui/video-player.astro';
+
+const { block } = Astro.props;
+---
+
+<div data-block-video={block?.id}>
+  <VideoPlayer item={block} variant="compact" headingTag="h2" />
+</div>

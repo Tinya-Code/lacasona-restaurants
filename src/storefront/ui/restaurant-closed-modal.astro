@@ -1,0 +1,125 @@
+---
+/**
+ * RestaurantClosedModal — bottom sheet listing the weekly opening hours.
+ *
+ * Port of Angular `src/app/components/restaurant-closed-modal/*` (which wrapped
+ * `app-modal`); the backdrop + sheet live here so the port needs no extra
+ * primitive.
+ *
+ * Visibility is driven by `cartService.isBusinessClosed` (the Angular input
+ * `isOpen` came from the same signal), and "Entendido" / the backdrop dispatch
+ * the Angular `close` output by calling `cartService.closeBusinessClosedModal()`.
+ *
+ * Props:
+ * - `businessHours` — weekly schedule the page loaded (F5); a missing day
+ *                     renders as "Cerrado"
+ */
+import Clock from '../icons/clock.astro';
+import X from '../icons/x.astro';
+import HoursGroups from './hours-groups.astro';
+import { WEEK_DAYS } from '../services/business-hours.service.js';
+import type { BusinessHours } from '../types/menu';
+
+interface Props {
+  businessHours?: BusinessHours;
+  strictSchedule?: boolean;
+}
+
+const { businessHours = {}, strictSchedule = true } = Astro.props;
+
+const hasHours = WEEK_DAYS.some((day) => businessHours[day.key]?.isOpen);
+---
+
+<div data-restaurant-closed-modal hidden>
+  <!-- Backdrop -->
+  <div
+    data-closed-backdrop
+    class="fixed inset-0 bg-slate-900/40 backdrop-blur-sm z-50 transition-all duration-300"
+  ></div>
+
+  <!-- Sheet -->
+  <div
+    class="fixed bottom-0 left-0 right-0 backdrop-blur-3xl bg-white rounded-t-4xl z-50 max-h-[92vh] flex flex-col p-6 transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] max-w-4xl mx-auto"
+  >
+    <!-- Header -->
+    <div class="px-6 py-4 flex items-center justify-between border-b-2 border-secondary/10 ">
+      <h2 class="font-display text-slate-800 text-xl overflow-hidden text-ellipsis whitespace-nowrap">
+        {strictSchedule ? "Restaurante Cerrado" : "Fuera de horario de atención"}
+      </h2>
+      <button
+        data-closed-dismiss
+        type="button"
+        class="p-2 rounded-full text-secondary hover:bg-slate-100 hover:text-slate-800 transition-all"
+        aria-label="Cerrar"
+      >
+        <X class="w-6 h-6" />
+      </button>
+    </div>
+
+    <!-- Content -->
+    <div class="grow overflow-y-auto pt-4">
+      <div class="flex flex-col items-center text-center ">
+        <div
+          class:list={[
+            "w-18 h-18 rounded-full flex items-center justify-center mb-4",
+            strictSchedule ? "bg-red-100 text-red-500" : "bg-amber-100 text-amber-600",
+          ]}
+        >
+          <Clock class="w-14 h-14" />
+        </div>
+        <h3 class="text-xl font-bold text-secondary mb-2">
+          {strictSchedule ? "¡Lo sentimos!" : "Estamos fuera de horario"}
+        </h3>
+        <p class="text-secondary/60 mb-6">
+          {
+            strictSchedule
+              ? "Actualmente no estamos recibiendo pedidos. Consulta nuestros horarios:"
+              : "Actualmente estamos fuera de nuestro horario de atención. Igual puedes realizar tu pedido y lo atenderemos apenas abramos. Consulta nuestros horarios:"
+          }
+        </p>
+
+        {
+          hasHours && (
+            <HoursGroups businessHours={businessHours} tone="on-light" />
+          )
+        }
+
+        {
+          !strictSchedule && (
+            <button
+              data-closed-continue
+              type="button"
+              class="mt-6 w-full max-w-sm rounded-2xl bg-primary px-6 py-3.5 font-display text-sm font-bold text-secondary shadow-sm transition-all hover:opacity-95 active:scale-95"
+            >
+              Entendido, continuar con mi pedido
+            </button>
+          )
+        }
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  import { cartService } from '../services/cart.service.js';
+
+  const root = document.querySelector<HTMLElement>('[data-restaurant-closed-modal]');
+  if (root) {
+    const render = () => {
+      root.hidden = !cartService.isBusinessClosed.get();
+    };
+
+    cartService.isBusinessClosed.subscribe(render, { immediate: true });
+
+    root.addEventListener('click', (event) => {
+      const target = event.target instanceof Element ? event.target : null;
+      if (target?.closest('[data-closed-continue]')) {
+        cartService.continueOutsideHours();
+        return;
+      }
+      if (target?.closest('[data-closed-dismiss], [data-closed-backdrop]')) {
+        cartService.closeBusinessClosedModal();
+      }
+    });
+  }
+</script>

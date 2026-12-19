@@ -1,0 +1,167 @@
+---
+/**
+ * MenuBlock — generic skeleton for one menu section.
+ *
+ * Accepts either a declarative `layoutConfig` from `theme.json`
+ * (`theme.blocks[blockId]`) + `defaultLayout` (`theme.menu.default_layout`)
+ * OR explicit class overrides for backward compatibility.
+ */
+import TemplateCard from '../cards/template-card.astro';
+import TemplateSectionTitle from '../template-section-title.astro';
+import DecorationRenderer from './decoration-renderer.astro';
+import { resolveBlockLayout } from './layout-presets';
+import type {
+  CategoryCardMap,
+  DecorationItem,
+  MenuBlockLayoutConfig,
+  MenuCategory,
+  MenuDefaultLayout,
+  RailDecorationItem,
+  ThemeCards,
+} from '../../types/menu';
+
+interface Props {
+  blockId?: string;
+  categories?: MenuCategory[];
+  layoutConfig?: MenuBlockLayoutConfig | DecorationItem[];
+  defaultLayout?: MenuDefaultLayout;
+  cardsConfig?: ThemeCards;
+  decorations?: DecorationItem[];
+  sectionAttrs?: Record<string, string>;
+  outerClass?: string;
+  cardsClass?: string;
+  categorySectionClass?: string;
+  canOrder?: boolean;
+}
+
+const {
+  blockId,
+  categories = [],
+  layoutConfig,
+  defaultLayout,
+  cardsConfig,
+  decorations: legacyDecorations,
+  sectionAttrs = {},
+  outerClass: outerOverride,
+  cardsClass: cardsOverride,
+  categorySectionClass: sectionOverride,
+  canOrder = true,
+} = Astro.props;
+
+function resolveCategoryCard(cat: MenuCategory): CategoryCardMap {
+  return {
+    ...cat.card,
+    ...cardsConfig?.default_product,
+    ...(blockId ? cardsConfig?.blocks?.[blockId] : undefined),
+    ...(cat.id ? cardsConfig?.categories?.[cat.id] : undefined),
+  };
+}
+
+const resolved = resolveBlockLayout(
+  layoutConfig ?? legacyDecorations,
+  defaultLayout,
+);
+
+const outerClass = outerOverride ?? resolved.outerClass;
+const categorySectionClass = sectionOverride ?? resolved.categorySectionClass;
+const cardsClass = cardsOverride ?? resolved.cardsClass;
+const decorations = resolved.decorations;
+
+const indexedDecorations = decorations.map((item, idx) => ({ item, idx }));
+const leftEntries = indexedDecorations.filter((e) => e.item.slot === 'left');
+const rightEntries = indexedDecorations.filter((e) => e.item.slot === 'right');
+const extraEntries = indexedDecorations.filter((e) => e.item.slot === 'extra');
+
+const leftDecorations = leftEntries.map((e) => e.item);
+const rightDecorations = rightEntries.map((e) => e.item);
+const extraDecorations = extraEntries.map((e) => e.item);
+
+const railItem = decorations.find((d) => d.type === 'rail') as RailDecorationItem | undefined;
+const resolvedSectionAttrs = {
+  ...(blockId ? { [`data-${blockId}`]: '' } : {}),
+  ...sectionAttrs,
+  ...(railItem && !sectionAttrs['data-maki-urls']
+    ? { 'data-maki-urls': JSON.stringify(railItem.items ?? []) }
+    : {}),
+};
+
+const hasLeft = leftDecorations.length > 0;
+const hasRight = rightDecorations.length > 0;
+const hasDecorations = hasLeft || hasRight;
+const hasCustomSlot = Astro.slots.has('default');
+---
+
+{
+  (categories.length > 0 || hasCustomSlot) && (
+    <section
+      {...resolvedSectionAttrs}
+      class={`relative py-12 px-8${hasDecorations ? ' overflow-hidden' : ''}`}
+    >
+      <div class={`grid ${outerClass}`}>
+        {hasLeft && (
+          <DecorationRenderer
+            blockId={blockId}
+            itemIndices={leftEntries.map((e) => e.idx)}
+            items={leftDecorations}
+            defaultContainerClass={resolved.decorContainerClass}
+          />
+        )}
+
+        {categories.map((cat) => (
+          <section
+            id={`category-${cat.id}`}
+            class={`flex flex-col scroll-mt-[140px] ${categorySectionClass}`.trim()}
+          >
+            <TemplateSectionTitle title={cat.name ?? ''} />
+
+            <div class={`grid ${cardsClass}`}>
+              {(cat.products ?? []).map((product) => (
+                <TemplateCard
+                  product={product}
+                  canOrder={canOrder}
+                  card={resolveCategoryCard(cat)}
+                />
+              ))}
+            </div>
+          </section>
+        ))}
+
+        {hasRight && (
+          <DecorationRenderer
+            blockId={blockId}
+            itemIndices={rightEntries.map((e) => e.idx)}
+            items={rightDecorations}
+            defaultContainerClass={resolved.decorContainerClass}
+          />
+        )}
+
+        {Astro.slots.has('extra') ? (
+          <slot name="extra" />
+        ) : (
+          extraDecorations.length > 0 && (
+            <DecorationRenderer
+              blockId={blockId}
+              itemIndices={extraEntries.map((e) => e.idx)}
+              items={extraDecorations}
+            />
+          )
+        )}
+      </div>
+
+      <slot />
+    </section>
+  )
+}
+
+<script>
+  import { initAnimations } from '../../scripts/animations';
+
+  const initAll = () => initAnimations(document);
+
+  if (document.readyState === 'complete') {
+    initAll();
+  } else {
+    window.addEventListener('load', initAll, { once: true });
+  }
+  document.addEventListener('astro:page-load', initAll);
+</script>

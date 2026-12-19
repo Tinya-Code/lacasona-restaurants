@@ -1,0 +1,203 @@
+{
+  "data": {
+    "page": {
+      "background": "https://picsum.photos/seed/menu-bg/400/400",
+      "header_bg": null,
+      "footer_bg": null
+    },
+    "brand": {
+      "logo_url": null
+    },
+    "share": {
+      "title": "SAZÓN DIGITAL — Menú",
+      "text": "Revisá nuestra carta digital y hacé tu pedido online.",
+      "label": "Compartir",
+      "button_title": "Compartir este menú"
+    },
+    "header": {
+      "layout": {
+        "logo_position": "left",
+        "show_name": true
+      },
+      "actions": [
+        {
+          "type": "link",
+          "href": "/galeria",
+          "label": "Galería",
+          "title": "Ver galería",
+          "icon": "images"
+        },
+        {
+          "type": "whatsapp",
+          "label": "WhatsApp",
+          "title": "Pedir por WhatsApp"
+        },
+        {
+          "type": "share"
+        }
+      ]
+    },
+    "cards": {
+      "combo": "combo-card",
+      "promotion": "promotion-card",
+      "default_product": {
+        "flat-with-image": "product-row",
+        "flat-no-image": "product-row",
+        "range-with-image": "product-card",
+        "range-no-image": "product-card"
+      }
+    },
+    "offers": {
+      "promotions": {
+        "enabled": true,
+        "title": "Promociones",
+        "description": "Aprovechá nuestras ofertas especiales",
+        "layout": "slider",
+        "show_arrows": true
+      },
+      "combos": {
+        "enabled": true,
+        "title": "Combos",
+        "description": "Combos especiales para compartir",
+        "layout": "slider",
+        "show_arrows": true
+      }
+    },
+    "menu": {
+      "default_layout": {
+        "preset": "full",
+        "cols_mobile": 2,
+        "cols_desktop": 4,
+        "gap": "md"
+      }
+    },
+    "blocks": {
+      "block-1": {
+        "preset": "decor-right",
+        "cols_mobile": 2,
+        "cols_desktop": 3,
+        "gap": "md",
+        "decorations": [
+          {
+            "slot": "left",
+            "type": "rail",
+            "show_mobile": false,
+            "show_desktop": true,
+            "items": [
+              "https://picsum.photos/seed/rail-1/160/160",
+              "https://picsum.photos/seed/rail-2/160/160",
+              "https://picsum.photos/seed/rail-3/160/160"
+            ]
+          },
+          {
+            "slot": "right",
+            "type": "image",
+            "src": "https://picsum.photos/seed/decor-main/400/600",
+            "alt": "Decoración del menú",
+            "animation": "parallax",
+            "show_mobile": false,
+            "show_desktop": true,
+            "desktop": {
+              "anchor": "top",
+              "offset_x": -60,
+              "offset_y": 0,
+              "width": 320
+            },
+            "mobile": {
+              "anchor": "top",
+              "offset_x": 0,
+              "offset_y": 0,
+              "width": 160
+            }
+          }
+        ]
+      },
+      "block-2": {
+        "preset": "full",
+        "cols_mobile": 2,
+        "cols_desktop": 4,
+        "gap": "md",
+        "decorations": []
+      },
+      "block-3": {
+        "preset": "decor-right",
+        "cols_mobile": 2,
+        "cols_desktop": 3,
+        "gap": "md",
+        "decorations": [
+          {
+            "slot": "right",
+            "type": "group",
+            "show_mobile": false,
+            "show_desktop": true,
+            "images": [
+              {
+                "src": "https://picsum.photos/seed/wings-bg/600/400",
+                "alt": "Decoración superior",
+                "desktop": {
+                  "anchor": "top",
+                  "offset_x": -40,
+                  "offset_y": 20,
+                  "width": 320
+                }
+              },
+              {
+                "src": "https://picsum.photos/seed/wings-bg-2/600/400",
+                "alt": "Decoración inferior",
+                "desktop": {
+                  "anchor": "bottom",
+                  "offset_x": -40,
+                  "offset_y": 20,
+                  "width": 320
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "block-4": {
+        "preset": "full",
+        "cols_mobile": 2,
+        "cols_desktop": 4,
+        "gap": "md",
+        "decorations": []
+      },
+      "block-5": {
+        "preset": "full",
+        "cols_mobile": 2,
+        "cols_desktop": 4,
+        "gap": "md",
+        "decorations": []
+      },
+      "block-6": {
+        "preset": "decor-left",
+        "cols_mobile": 2,
+        "cols_desktop": 3,
+        "gap": "md",
+        "decorations": [
+          {
+            "slot": "left",
+            "type": "image",
+            "src": "https://picsum.photos/seed/cocktails-bg/600/900",
+            "alt": "Cócteles Vertical",
+            "show_mobile": false,
+            "show_desktop": true,
+            "desktop": {
+              "anchor": "center",
+              "offset_x": -60,
+              "offset_y": 0,
+              "width": 340
+            }
+          }
+        ]
+      },
+      "block-7": {
+        "preset": "split-extra",
+        "cols_mobile": 1,
+        "cols_desktop": 1,
+        "gap": "md",
+        "decorations": []
+      }
+    }
+  }
+}
