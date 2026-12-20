@@ -3,6 +3,7 @@
     "page": {
       "background": "/images/fondo-onda.svg",
       "header_bg": "/images/banner.png",
+      "header_bg_mobile": "/images/uploads/banner-mobile.jpeg",
       "footer_bg": null
     },
     "brand": {
@@ -53,7 +54,8 @@
         "block-4": {
           "flat-with-image": "product-row"
         }
-      }
+      },
+      "categories": {}
     },
     "offers": {
       "promotions": {
@@ -103,39 +105,23 @@
           {
             "slot": "left",
             "type": "group",
-            "show_mobile": true,
+            "show_mobile": false,
             "show_desktop": true,
             "images": [
               {
-                "src": "https://res.cloudinary.com/dztatdahl/image/upload/v1779052101/alitas-fondo_x20kdr.png",
-                "alt": "Alitas de la casa",
+                "src": "/images/decorators/broaster-fondo.webp",
+                "alt": "",
                 "mobile": {
                   "anchor": "top",
-                  "offset_x": -2,
-                  "offset_y": -22,
-                  "width": 338
-                },
-                "desktop": {
-                  "anchor": "top",
-                  "offset_x": -30,
-                  "offset_y": 39,
-                  "width": 405
-                }
-              },
-              {
-                "src": "https://res.cloudinary.com/dztatdahl/image/upload/v1779052107/alitas-2-fondo_rrnlfx.png",
-                "alt": "Alitas de la casa",
-                "mobile": {
-                  "anchor": "bottom",
-                  "offset_x": 361,
-                  "offset_y": -46,
-                  "width": 336
+                  "offset_x": 0,
+                  "offset_y": 0,
+                  "width": 160
                 },
                 "desktop": {
                   "anchor": "bottom",
-                  "offset_x": -34,
-                  "offset_y": 2,
-                  "width": 410
+                  "offset_x": -48,
+                  "offset_y": 243,
+                  "width": 430
                 }
               }
             ]
