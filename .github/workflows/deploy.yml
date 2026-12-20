@@ -45,8 +45,14 @@ jobs:
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
 
+      # .env is gitignored, so CI never sees PUBLIC_DATA_MODE: without it the
+      # build falls back to local fixtures and the site stops reflecting the
+      # live API. Inject the data-mode env explicitly at build time.
       - name: Build Astro
         run: pnpm build
+        env:
+          PUBLIC_DATA_MODE: api
+          PUBLIC_API_URL: https://script.google.com/macros/s/AKfycbz-LibPQOUSxWc4IlBFiCs6cWlOLgzG1IcHd77SRaVYyAcEaJ-Z4OsmCvOmg1A41XjdNg/exec
 
       - name: Verify static build
         run: |
