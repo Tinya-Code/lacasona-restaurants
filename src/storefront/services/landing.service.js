@@ -82,7 +82,7 @@ export async function getLanding(settings, promotions = [], menuBlocks = []) {
         return {
           ...block,
           _resolved_whatsapp_href: waHref,
-          _resolved_menu_href: block.cta_menu?.href ?? '/menu',
+          _resolved_menu_href: block.cta_menu?.href ?? '/menu-la-casona-manchay',
         };
       }
 

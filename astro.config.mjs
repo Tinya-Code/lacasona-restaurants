@@ -8,7 +8,7 @@ import { devStudio } from './src/dev-studio/integration.mjs';
 
 // https://astro.build/config
 export default defineConfig({
-  site: 'https://example.com', // TODO: set your production URL (sitemap + canonicals)
+  site: 'https://lacasonapolleria.com', // production URL (sitemap + canonicals)
   integrations: [sitemap(), devStudio()],
 
   vite: {

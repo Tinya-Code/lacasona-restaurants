@@ -20,7 +20,7 @@ Every path belongs to an update zone (next section): **Core** = template-managed
 | Path | Role | Zone |
 | --- | --- | --- |
 | `src/storefront/` | The whole domain — the portable core: `services/` (data access + fallbacks), `types/` (contracts), `menu/` (blocks, cards, product detail), `commerce/` (cart), `layout/`, `ui/` (modals), `home/`, `enlaces/`, `icons/`, `scripts/`, `styles/`, `utils/` | Core |
-| `src/pages/` | The four routes: `index.astro` (landing), `menu.astro`, `galeria.astro`, `enlaces.astro` | Composition |
+| `src/pages/` | The four routes: `index.astro` (landing), `menu-la-casona-manchay.astro`, `galeria.astro`, `enlaces.astro` | Composition |
 | `src/data/api/` | Fixture objects — copy as placeholders, then replace with your declared data | App |
 | `src/styles/tokens.css` | Brand: fonts (`@font-face`) + Tailwind v4 `@theme` tokens | App |
 | `public/` | Static assets (logos, images, favicon) | App |
@@ -37,9 +37,9 @@ A template is only updatable where the owner did NOT edit — the same reason
 
 | Zone | Paths | Rule |
 | --- | --- | --- |
-| **Core** | `src/storefront/`, `src/pages/`, `scripts/smoke.mjs`, tooling | Don't edit — extend through the seams instead: design slots in `menu.astro`, fixtures, tokens. Template updates apply cleanly here. |
+| **Core** | `src/storefront/`, `src/pages/`, `scripts/smoke.mjs`, tooling | Don't edit — extend through the seams instead: design slots in `menu-la-casona-manchay.astro`, fixtures, tokens. Template updates apply cleanly here. |
 | **App** | `src/data/api/*.json`, `src/styles/tokens.css`, `public/`, `scripts/smoke-data.json` | Yours forever. `.gitattributes` marks these `merge=ours`, so an update merge never overwrites your data, brand, or assets. |
-| **Composition** | The parts of `src/pages/*.astro` / `menu.astro` you customize | Conflicts appear only where you edited; resolve by hand (keep yours or take the template's). |
+| **Composition** | The parts of `src/pages/*.astro` / `menu-la-casona-manchay.astro` you customize | Conflicts appear only where you edited; resolve by hand (keep yours or take the template's). |
 
 Applying an update (the scaffolder will wire the `upstream` remote and the copied
 version for you):
@@ -126,7 +126,7 @@ Required for a working site:
 - **Brand tokens**: fonts and colors live in `src/styles/tokens.css` (app zone —
   `@font-face` + Tailwind v4 `@theme`, imported by `src/storefront/styles/global.css`).
   Change brand there — never hardcode colors in components.
-- **Design slots**: per-block card designs are wired in `src/pages/menu.astro` — the port point
+- **Design slots**: per-block card designs are wired in `src/pages/menu-la-casona-manchay.astro` — the port point
   documented in `doc/menu-cards.md`.
 
 ## Endpoint manifest

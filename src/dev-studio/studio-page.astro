@@ -30,7 +30,7 @@ import './studio.css';
         <!-- Route Switcher -->
         <div class="hidden md:flex items-center gap-1 rounded-lg border border-zinc-800 bg-zinc-950 p-1">
           <button type="button" data-route="/" class="route-btn rounded-md px-2.5 py-1 text-xs font-medium text-zinc-400 hover:text-zinc-100 transition-colors">Landing (/)</button>
-          <button type="button" data-route="/menu" class="route-btn rounded-md px-2.5 py-1 text-xs font-medium bg-zinc-800 text-zinc-100 transition-colors">Menú (/menu)</button>
+          <button type="button" data-route="/menu-la-casona-manchay" class="route-btn rounded-md px-2.5 py-1 text-xs font-medium bg-zinc-800 text-zinc-100 transition-colors">Menú (/menu-la-casona-manchay)</button>
           <button type="button" data-route="/enlaces" class="route-btn rounded-md px-2.5 py-1 text-xs font-medium text-zinc-400 hover:text-zinc-100 transition-colors">Enlaces</button>
           <button type="button" data-route="/galeria" class="route-btn rounded-md px-2.5 py-1 text-xs font-medium text-zinc-400 hover:text-zinc-100 transition-colors">Galería</button>
         </div>
@@ -93,7 +93,7 @@ import './studio.css';
         <!-- Right Live Preview (Double-Buffered) -->
         <main class="hidden sm:flex flex-1 min-w-0 flex-col bg-zinc-950 p-3.5 overflow-hidden items-center justify-center">
           <div id="preview-shell" class="relative w-full h-full max-w-full rounded-xl border border-zinc-800 bg-zinc-900 shadow-2xl overflow-hidden transition-[width] duration-200">
-            <iframe id="preview-frame-a" src="/menu" class="absolute inset-0 w-full h-full bg-zinc-950 z-10 opacity-100 transition-opacity duration-150" title="Vista previa en vivo"></iframe>
+            <iframe id="preview-frame-a" src="/menu-la-casona-manchay" class="absolute inset-0 w-full h-full bg-zinc-950 z-10 opacity-100 transition-opacity duration-150" title="Vista previa en vivo"></iframe>
             <iframe id="preview-frame-b" src="about:blank" class="absolute inset-0 w-full h-full bg-zinc-950 z-0 opacity-0 pointer-events-none transition-opacity duration-150" title="Vista previa buffer"></iframe>
           </div>
         </main>
@@ -127,7 +127,7 @@ import './studio.css';
       } from './canvas-controller.js';
 
       const FIXED_BLOCKS = ['block-1', 'block-2', 'block-3', 'block-4', 'block-5', 'block-6', 'block-7'];
-      const TAB_ROUTES = { theme: '/menu', landing: '/', enlaces: '/enlaces' };
+      const TAB_ROUTES = { theme: '/menu-la-casona-manchay', landing: '/', enlaces: '/enlaces' };
 
       const PRESET_OPTIONS = [
         { value: 'full', label: 'Ancho completo (sin decoración)' },
@@ -207,7 +207,7 @@ import './studio.css';
         activeTab: 'theme',
         themeSubTab: 'blocks',
         selectedBlock: 'block-1',
-        activeRoute: '/menu',
+        activeRoute: '/menu-la-casona-manchay',
         expandedLanding: new Set(),
         expandedLandingMedia: new Set(),
         expandedEnlaces: new Set(),
@@ -298,7 +298,7 @@ import './studio.css';
         getState: () => ({
           theme: state.theme,
           viewportMode: state.viewportMode,
-          canvasEnabled: state.canvasEnabled && state.activeRoute === '/menu',
+          canvasEnabled: state.canvasEnabled && state.activeRoute === '/menu-la-casona-manchay',
           selectedDecorKey: state.selectedDecorKey,
         }),
         onSelect: (decorKey) => {
@@ -1918,12 +1918,12 @@ import './studio.css';
               tagline: null,
               show_hours_badge: true,
               cta_whatsapp: { enabled: true, label: 'Pedir por WhatsApp', href: 'whatsapp', message: 'Hola, quiero hacer un pedido' },
-              cta_menu: { enabled: true, label: 'Ver menú completo', href: '/menu' },
+              cta_menu: { enabled: true, label: 'Ver menú completo', href: '/menu-la-casona-manchay' },
             };
           case 'promotions':
-            return { id, type: 'promotions', enabled: true, title: 'Promociones', badge: 'Ofertas', max_items: 4, see_all_label: 'Ver todas', see_all_href: '/menu' };
+            return { id, type: 'promotions', enabled: true, title: 'Promociones', badge: 'Ofertas', max_items: 4, see_all_label: 'Ver todas', see_all_href: '/menu-la-casona-manchay' };
           case 'recommended':
-            return { id, type: 'recommended', enabled: true, title: 'Recomendados', badge: 'Lo mejor', max_items: 10, see_all_label: 'Ver menú', see_all_href: '/menu' };
+            return { id, type: 'recommended', enabled: true, title: 'Recomendados', badge: 'Lo mejor', max_items: 10, see_all_label: 'Ver menú', see_all_href: '/menu-la-casona-manchay' };
           case 'media':
             return { id, type: 'media', enabled: true, title: 'Destacados', badge: 'Novedades', items: [] };
           case 'banner':
@@ -1933,7 +1933,7 @@ import './studio.css';
           case 'video':
             return { id, type: 'video', enabled: true, layout: 'half', provider: 'tiktok', video_id: '', title: 'Video', caption: '' };
           case 'nav-cards':
-            return { id, type: 'nav-cards', enabled: true, cards: [{ id: `card-${Date.now()}`, icon: 'utensils', title: 'Ver Menú', description: '', cta_label: 'Explorar', href: '/menu' }] };
+            return { id, type: 'nav-cards', enabled: true, cards: [{ id: `card-${Date.now()}`, icon: 'utensils', title: 'Ver Menú', description: '', cta_label: 'Explorar', href: '/menu-la-casona-manchay' }] };
         }
       }
 
@@ -2103,7 +2103,7 @@ import './studio.css';
                 } else if (block.type === 'nav-cards') {
                   body.appendChild(
                     smallAddBtn('+ Tarjeta', () => {
-                      block.cards.push({ id: `card-${Date.now()}`, icon: 'utensils', title: 'Nueva tarjeta', description: '', cta_label: 'Ver más', href: '/menu' });
+                      block.cards.push({ id: `card-${Date.now()}`, icon: 'utensils', title: 'Nueva tarjeta', description: '', cta_label: 'Ver más', href: '/menu-la-casona-manchay' });
                       markDirty();
                       renderActiveEditor();
                     }),
@@ -2193,7 +2193,7 @@ import './studio.css';
           case 'video':
             return { id, type: 'video', enabled: true, title: 'Video', provider: 'tiktok', video_id: '', autoplay: false, muted: false, caption: '' };
           case 'product-carousel':
-            return { id, type: 'product-carousel', enabled: true, title: 'Recomendados', subtitle: '', filter: 'recommended', max_items: 8, cta_label: 'Ver menú', cta_href: '/menu' };
+            return { id, type: 'product-carousel', enabled: true, title: 'Recomendados', subtitle: '', filter: 'recommended', max_items: 8, cta_label: 'Ver menú', cta_href: '/menu-la-casona-manchay' };
           case 'gallery-grid':
             return { id, type: 'gallery-grid', enabled: true, title: 'Galería', max_items: 6, cta_label: 'Ver galería', cta_href: '/galeria' };
           case 'divider':

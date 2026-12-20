@@ -32,7 +32,7 @@ const whatsappLabel = block?.cta_whatsapp?.label ?? "Pedir por WhatsApp";
 const showWhatsapp = block?.cta_whatsapp
   ? block.cta_whatsapp.enabled !== false && !!whatsappUrl
   : !!whatsappUrl;
-const menuHref = block?._resolved_menu_href ?? "/menu";
+const menuHref = block?._resolved_menu_href ?? "/menu-la-casona-manchay";
 const menuLabel = block?.cta_menu?.label ?? "Ver menú completo";
 const showMenu = block?.cta_menu ? block.cta_menu.enabled !== false : true;
 const showBadge = block?.show_hours_badge ?? true;
@@ -60,7 +60,7 @@ const overlayRangeVh = revealCfg.overlay_range_vh ?? 45;
 // Brand lockup — the last word of the name is rendered in gold.
 // Allusive gallo-chef image above the name; falls back to the logo if it
 // ever fails to load.
-const heroImageSrc = "/images/gallo-chef.webp";
+const heroImageSrc = "";
 const logoFallbackSrc = null;
 const nameWords = (restaurantName ?? "").trim().split(/\s+/).filter(Boolean);
 const splitName = nameWords.length > 1;
@@ -114,6 +114,9 @@ const nameAccent = splitName ? nameWords[nameWords.length - 1] : nameWords[0] ??
           class="absolute w-36 h-36 sm:w-44 sm:h-44 md:w-52 md:h-52 rounded-full bg-primary/35 blur-3xl"
           aria-hidden="true"
         ></span>
+        { heroImageSrc &&
+
+        
         <img
           src={heroImageSrc}
           alt={restaurantName}
@@ -122,15 +125,16 @@ const nameAccent = splitName ? nameWords[nameWords.length - 1] : nameWords[0] ??
           class="hero-logo relative w-32 h-32 sm:w-40 sm:h-40 md:w-48 md:h-48 object-contain drop-shadow-[0_16px_40px_rgba(0,0,0,0.55)]"
           onerror={`this.onerror=null; this.src='${logoFallbackSrc}'`}
         />
+        }
       </div>
 
       <!-- Brand headline -->
       <h1
-        class="text-5xl sm:text-6xl md:text-7xl font-body font-bold text-primary-text leading-[0.95] tracking-tighter"
+        class="text-8xl text-left sm:text-6xl md:text-8xl font-display font-bold text-primary-text leading-[0.95] tracking-tighter"
       >
         {splitName && <span class="block">{namePrefix}</span>}
         <span
-          class={`hero-brand text-accent drop-shadow-[0_4px_28px_rgba(229,57,53,0.5)]${splitName ? " block" : ""}`}
+          class={`  drop-shadow-[0_4px_28px_rgba(229,57,53,0.5)]${splitName ? " block" : ""}`}
         >
           {nameAccent}
         </span>

@@ -4,11 +4,32 @@
   "show_once_per_session": true,
   "items": [
     {
-      "id": "flyer-promocion",
-      "title": "Sábado de Promo",
-      "image": "https://picsum.photos/seed/promo_cffb90df-8bdd-4e74-8191-e8da455ec5d0/800/600",
-      "link": "#category-cffb90df-8bdd-4e74-8191-e8da455ec5d0",
-      "alt": "Sábado de Promo — 4 piezas de tus makis favoritos"
+      "id": "flyer-lunes-de-alitas",
+      "title": "Lunes de alitas",
+      "image": "https://res.cloudinary.com/dzdlyynhv/image/upload/v1796520847/banners/pbsmfo0jiihn6nmgv55z.jpg",
+      "link": "/menu-la-casona-manchay",
+      "alt": "Lunes de alitas"
+    },
+    {
+      "id": "flyer-jueves-de-pollito-a-la-brasa",
+      "title": "Jueves de pollito a la brasa",
+      "image": "https://res.cloudinary.com/dzdlyynhv/image/upload/v1796520491/banners/tekahinbxd2rludk18hd.jpg",
+      "link": "/menu-la-casona-manchay",
+      "alt": "Jueves de pollito a la brasa"
+    },
+    {
+      "id": "flyer-combos-con-chaufa",
+      "title": "Combos con chaufa",
+      "image": "https://res.cloudinary.com/dzdlyynhv/image/upload/v1796520456/banners/u1ihldka4h9jtx3a8ghu.jpg",
+      "link": "/menu-la-casona-manchay",
+      "alt": "Combos con chaufa"
+    },
+    {
+      "id": "flyer-ofertas-familiares",
+      "title": "OFERTAS FAMILIARES",
+      "image": "https://res.cloudinary.com/dzdlyynhv/image/upload/v1796520730/banners/grpeh40ztnsmnycaybkl.jpg",
+      "link": "/menu-la-casona-manchay",
+      "alt": "OFERTAS FAMILIARES"
     }
   ]
 }

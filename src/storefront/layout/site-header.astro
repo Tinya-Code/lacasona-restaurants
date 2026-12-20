@@ -29,7 +29,7 @@ const restaurantName = restaurant?.name ?? settings?.name ?? "";
 const logoUrl = theme?.brand?.logo_url ?? null;
 
 const currentPath = Astro.url.pathname.replace(/\/$/, "") || "/";
-const isMenuActive = currentPath === "/menu";
+const isMenuActive = currentPath === "/menu-la-casona-manchay";
 const isGaleriaActive = currentPath === "/galeria";
 ---
 
@@ -42,7 +42,7 @@ const isGaleriaActive = currentPath === "/galeria";
     class="mx-auto rounded-full font-display w-full p-1 backdrop-blur-sm max-w-md md:max-w-xl flex flex-wrap border border-gray-400/20 items-center justify-center gap-6 sm:gap-10 uppercase tracking-wider"
   >
     <a
-      href="/menu"
+      href="/menu-la-casona-manchay"
       class={`transition-colors py-1 border-b-2 ${
         isMenuActive
           ? "text-primary border-primary"

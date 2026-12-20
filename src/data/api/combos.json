@@ -1,25 +1,36 @@
 {
   "data": [
     {
-      "id": "43756cc2-b8ab-491c-a056-735dd8180b18",
-      "name": "Combo Maquilovers",
-      "description": "24 cortes (4 sabores a elección) + 6 alistas + 1 Gaseosa personal",
+      "id": "combo-combo-para-5",
+      "name": "Combo para 5",
+      "description": "1 pollo y 1/4 + porción de papas fritas + ensalada + Inca Kola 1.5 lt.",
       "image": {
-        "url": "https://picsum.photos/seed/combo_43756cc2-b8ab-491c-a056-735dd8180b18/800/600",
-        "alt": "Combo Maquilovers — Sazón Digital"
+        "url": "https://res.cloudinary.com/dzdlyynhv/image/upload/v1784489241/combos/mc6wirr6uxhjsrgr7qta.png",
+        "alt": "Combo para 5"
       },
-      "price": 53,
+      "price": 72,
       "price_before": null
     },
     {
-      "id": "773fee12-347b-4855-93bf-8829cb66f58f",
-      "name": "Combo familiar",
-      "description": "48 cortes (4 sabores a elección) + 2 gaseosa (250ml)",
+      "id": "combo-combo-para-6",
+      "name": "Combo para 6",
+      "description": "1 pollo y 1/2 + porción de papas + ensalada familiar + Inca Kola 1.5 lt.",
       "image": {
-        "url": "https://picsum.photos/seed/combo_773fee12-347b-4855-93bf-8829cb66f58f/800/600",
-        "alt": "Combo familiar — Sazón Digital"
+        "url": "https://res.cloudinary.com/dzdlyynhv/image/upload/v1784823634/combos/wvc8wg6m9saimiqekvf0.png",
+        "alt": "Combo para 6"
       },
-      "price": 85,
+      "price": 82,
+      "price_before": null
+    },
+    {
+      "id": "combo-mostro-familiar",
+      "name": "Mostro Familiar",
+      "description": "1 pollo + arroz chaufa familiar + porción de papas + ensalada + Inca Kola 1.5 lt",
+      "image": {
+        "url": "https://res.cloudinary.com/dzdlyynhv/image/upload/v1784825596/combos/ryamtp9as5d2hiheozzi.png",
+        "alt": "Mostro Familiar"
+      },
+      "price": 75,
       "price_before": null
     }
   ]

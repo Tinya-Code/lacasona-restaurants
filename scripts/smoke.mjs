@@ -118,7 +118,7 @@ async function runSmoke() {
       expression: 'JSON.stringify(Array.from(document.querySelectorAll("#home-navigation a[href]")).map(a => a.getAttribute("href")))',
     })).result.value);
     console.log('  [PASS] Landing CTA hrefs:', ctaHrefs);
-    assert.ok(ctaHrefs.includes('/menu'), 'Missing /menu CTA');
+    assert.ok(ctaHrefs.includes('/menu-la-casona-manchay'), 'Missing /menu-la-casona-manchay CTA');
     assert.ok(ctaHrefs.includes('/galeria'), 'Missing /galeria CTA');
     assert.ok(ctaHrefs.includes('/enlaces'), 'Missing /enlaces CTA');
     assert.equal(ctaHrefs.length, expectations.landingCtaCards, `Expected exactly ${expectations.landingCtaCards} CTA cards in main section`);

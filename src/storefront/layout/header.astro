@@ -109,7 +109,7 @@ const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${mapsQuery}`;
             <img
               src={logoUrl}
               alt={restaurantName}
-              class="w-full h-full object-cover"
+              class="w-full h-full rounded-full object-cover"
             />
           </div>
         ) : (
@@ -128,7 +128,7 @@ const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${mapsQuery}`;
         showName ? (
           <h1 class="text-6xl md:text-8xl font-display text-white leading-none tracking-tighter">
             {splitName && <span>{namePrefix} </span>}
-            <span class="brand-accent text-accent">{nameAccent}</span>
+            <span class=" font-display ">{nameAccent}</span>
           </h1>
         ) : (
           <h1 class="sr-only">{restaurantName}</h1>

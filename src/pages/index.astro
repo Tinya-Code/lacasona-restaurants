@@ -80,7 +80,7 @@ const whatsappUrl = primaryWhatsapp ? WhatsApp.linkForContact(primaryWhatsapp, w
   <div class="min-h-screen flex flex-col bg-secondary text-primary-text font-body selection:bg-primary selection:text-white">
     <SiteHeader restaurant={restaurant} settings={settings} theme={theme} />
 
-    <main class="flex-1 flex flex-col">
+    <main class="flex-1 flex flex-col gap-4">
       {blocks.map((block) => {
         switch (block.type) {
           case 'hero':

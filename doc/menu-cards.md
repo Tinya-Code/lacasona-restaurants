@@ -3,13 +3,13 @@
 Slot-based, template-ready card architecture: `TemplateCard` routes each product to a
 named design slot by state (price range × image), and every design is a swappable
 component owning its own root and client contract. Porting this menu to another
-project means editing `src/pages/menu.astro` — the wiring file — not the components.
+project means editing `src/pages/menu-la-casona-manchay.astro` — the wiring file — not the components.
 
 ## Quick path — customize a block's design
 
 1. Create a design component in `src/storefront/menu/cards/product/` that owns the
    client contract (`data-template-card`, `data-has-range`, `data-product` on its root).
-2. Open `src/pages/menu.astro` and find the block (block-1 … block-7).
+2. Open `src/pages/menu-la-casona-manchay.astro` and find the block (block-1 … block-7).
 3. Replace the router inside that block's `<fragment slot="card">`, passing the state
    slot you want to override:
 
@@ -28,7 +28,7 @@ project means editing `src/pages/menu.astro` — the wiring file — not the com
 4. Verify: `pnpm build && node scripts/smoke.mjs` — expects 41 cards, 43 dialog hosts,
    card click opens the dialog, sticky label `12 Unidades`.
 
-block-6 in `menu.astro` is the live demo of this pattern.
+block-6 in `menu-la-casona-manchay.astro` is the live demo of this pattern.
 
 ## Architecture
 
@@ -43,7 +43,7 @@ block-6 in `menu.astro` is the live demo of this pattern.
 | `cards/promotion/promotion-card.astro` | Default promotion design |
 | `blocks/menu-block.astro` | Section skeleton; per-item `card` slot → `TemplateCard` fallback |
 | `blocks/block-combos.astro` / `block-promotions.astro` | Slider blocks; same slot pattern |
-| `pages/menu.astro` | **The port point**: declares the `card` wiring for all 10 blocks |
+| `pages/menu-la-casona-manchay.astro` | **The port point**: declares the `card` wiring for all 10 blocks |
 
 ## Product design slots
 
@@ -83,6 +83,6 @@ Combo and promotion routers dispatch on image only (`flat-with-image` /
 
 ## References
 
-- Client contract consumers: click delegation in `src/pages/menu.astro` (`<script>`),
+- Client contract consumers: click delegation in `src/pages/menu-la-casona-manchay.astro` (`<script>`),
   `readProduct` in `src/storefront/utils/dom`.
 - API v2 product/price_range shape: `doc/proposal-api-v2.md`.

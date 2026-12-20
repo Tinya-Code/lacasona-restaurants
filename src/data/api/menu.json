@@ -5,559 +5,70 @@
         "id": "block-1",
         "categories": [
           {
-            "id": "b93ca21c-70c0-4aa9-b56f-44d4a11ba15b",
-            "name": "Rolls",
+            "id": "cat-pollos-a-la-brasa",
+            "name": "Pollos a la Brasa",
             "description": "",
             "block_id": "block-1",
             "products": [
               {
-                "id": "c9b374f7-57f0-4a42-900b-7a238b6e7e60",
-                "name": "Acevichado",
-                "description": "Relleno de langostino y palta. Cubierto de pescado blanco y salsa acevichada.",
+                "id": "p-cuarto-casona",
+                "name": "Cuarto Casona",
+                "description": "1/4 de pollo + papas fritas + ensalada + crema",
                 "image": {
-                  "url": "https://picsum.photos/seed/product_c9b374f7-57f0-4a42-900b-7a238b6e7e60/800/600",
-                  "alt": "Acevichado — Sazón Digital"
-                },
-                "price": 18,
-                "price_range": {
-                  "id": "1df8cce0-f826-43c9-9ead-0b87f6c02a91",
-                  "name": "Makis",
-                  "entries": [
-                    {
-                      "qty": 12,
-                      "price": 18
-                    },
-                    {
-                      "qty": 24,
-                      "price": 33
-                    },
-                    {
-                      "qty": 36,
-                      "price": 49
-                    },
-                    {
-                      "qty": 48,
-                      "price": 63
-                    }
-                  ],
-                  "min_price": 18,
-                  "max_price": 63,
-                  "units_label": {
-                    "one": "Unidad",
-                    "other": "Unidades"
-                  }
-                },
-                "qty_label": null,
-                "is_recommended": true,
-                "is_hidden": false,
-                "category_id": "b93ca21c-70c0-4aa9-b56f-44d4a11ba15b"
-              },
-              {
-                "id": "79329406-07e3-4791-8433-9974e121faa9",
-                "name": "Furai",
-                "description": "Relleno de trucha, queso crema y palta. Cubierto de panko frito.",
-                "image": {
-                  "url": "https://picsum.photos/seed/product_79329406-07e3-4791-8433-9974e121faa9/800/600",
-                  "alt": "Furai — Sazón Digital"
-                },
-                "price": 15.5,
-                "price_range": {
-                  "id": "9047cfce-9a74-4193-a83c-c0be68dc4ae6",
-                  "name": "sushi",
-                  "entries": [
-                    {
-                      "qty": 12,
-                      "price": 15.5
-                    }
-                  ],
-                  "min_price": 15.5,
-                  "max_price": 15.5,
-                  "units_label": {
-                    "one": "Unidad",
-                    "other": "Unidades"
-                  }
-                },
-                "qty_label": null,
-                "is_recommended": false,
-                "is_hidden": false,
-                "category_id": "b93ca21c-70c0-4aa9-b56f-44d4a11ba15b"
-              },
-              {
-                "id": "5b226190-1c64-4c28-b5ff-6f10af39b5a8",
-                "name": "BBQ",
-                "description": "Relleno de langostino y palta. Cubierto de lomo, salsa BBQ y semillas de ajonjolí.",
-                "image": {
-                  "url": "https://picsum.photos/seed/product_5b226190-1c64-4c28-b5ff-6f10af39b5a8/800/600",
-                  "alt": "BBQ — Sazón Digital"
-                },
-                "price": 18,
-                "price_range": {
-                  "id": "1df8cce0-f826-43c9-9ead-0b87f6c02a91",
-                  "name": "Makis",
-                  "entries": [
-                    {
-                      "qty": 12,
-                      "price": 18
-                    },
-                    {
-                      "qty": 24,
-                      "price": 33
-                    },
-                    {
-                      "qty": 36,
-                      "price": 49
-                    },
-                    {
-                      "qty": 48,
-                      "price": 63
-                    }
-                  ],
-                  "min_price": 18,
-                  "max_price": 63,
-                  "units_label": {
-                    "one": "Unidad",
-                    "other": "Unidades"
-                  }
-                },
-                "qty_label": null,
-                "is_recommended": false,
-                "is_hidden": false,
-                "category_id": "b93ca21c-70c0-4aa9-b56f-44d4a11ba15b"
-              },
-              {
-                "id": "e1e2f9cd-843c-4604-8a6f-b7298f591996",
-                "name": "Avocado",
-                "description": "Relleno de langostino y queso crema. Cubierto de palta y salsa Tare.",
-                "image": {
-                  "url": "https://picsum.photos/seed/product_e1e2f9cd-843c-4604-8a6f-b7298f591996/800/600",
-                  "alt": "Avocado — Sazón Digital"
-                },
-                "price": 18,
-                "price_range": {
-                  "id": "1df8cce0-f826-43c9-9ead-0b87f6c02a91",
-                  "name": "Makis",
-                  "entries": [
-                    {
-                      "qty": 12,
-                      "price": 18
-                    },
-                    {
-                      "qty": 24,
-                      "price": 33
-                    },
-                    {
-                      "qty": 36,
-                      "price": 49
-                    },
-                    {
-                      "qty": 48,
-                      "price": 63
-                    }
-                  ],
-                  "min_price": 18,
-                  "max_price": 63,
-                  "units_label": {
-                    "one": "Unidad",
-                    "other": "Unidades"
-                  }
-                },
-                "qty_label": null,
-                "is_recommended": false,
-                "is_hidden": false,
-                "category_id": "b93ca21c-70c0-4aa9-b56f-44d4a11ba15b"
-              },
-              {
-                "id": "681c05ec-cbed-44ae-afd4-563aabe9c75a",
-                "name": "Ikigai",
-                "description": "Relleno de langostino y palta. Cubierto de tártara de pulpa de cangrejo, pulpo, queso parmesano y salsa Tare.",
-                "image": {
-                  "url": "https://picsum.photos/seed/product_681c05ec-cbed-44ae-afd4-563aabe9c75a/800/600",
-                  "alt": "Ikigai — Sazón Digital"
-                },
-                "price": 18,
-                "price_range": {
-                  "id": "1df8cce0-f826-43c9-9ead-0b87f6c02a91",
-                  "name": "Makis",
-                  "entries": [
-                    {
-                      "qty": 12,
-                      "price": 18
-                    },
-                    {
-                      "qty": 24,
-                      "price": 33
-                    },
-                    {
-                      "qty": 36,
-                      "price": 49
-                    },
-                    {
-                      "qty": 48,
-                      "price": 63
-                    }
-                  ],
-                  "min_price": 18,
-                  "max_price": 63,
-                  "units_label": {
-                    "one": "Unidad",
-                    "other": "Unidades"
-                  }
-                },
-                "qty_label": null,
-                "is_recommended": true,
-                "is_hidden": false,
-                "category_id": "b93ca21c-70c0-4aa9-b56f-44d4a11ba15b"
-              },
-              {
-                "id": "5ff36970-2632-4be0-a25a-9bb7d53fddfa",
-                "name": "Guacamole",
-                "description": "Relleno de langostino frito, queso crema. Cubierto de guacamole y hilos de camote.",
-                "image": {
-                  "url": "https://picsum.photos/seed/product_5ff36970-2632-4be0-a25a-9bb7d53fddfa/800/600",
-                  "alt": "Guacamole — Sazón Digital"
-                },
-                "price": 18,
-                "price_range": {
-                  "id": "1df8cce0-f826-43c9-9ead-0b87f6c02a91",
-                  "name": "Makis",
-                  "entries": [
-                    {
-                      "qty": 12,
-                      "price": 18
-                    },
-                    {
-                      "qty": 24,
-                      "price": 33
-                    },
-                    {
-                      "qty": 36,
-                      "price": 49
-                    },
-                    {
-                      "qty": 48,
-                      "price": 63
-                    }
-                  ],
-                  "min_price": 18,
-                  "max_price": 63,
-                  "units_label": {
-                    "one": "Unidad",
-                    "other": "Unidades"
-                  }
-                },
-                "qty_label": null,
-                "is_recommended": false,
-                "is_hidden": false,
-                "category_id": "b93ca21c-70c0-4aa9-b56f-44d4a11ba15b"
-              },
-              {
-                "id": "28060a44-779e-4441-a545-473e4ccbd10c",
-                "name": "California",
-                "description": "Relleno de trucha, queso crema y palta. Cubierto de semillas de ajonjolí, salsa Tare o maracuyá.",
-                "image": {
-                  "url": "https://picsum.photos/seed/product_28060a44-779e-4441-a545-473e4ccbd10c/800/600",
-                  "alt": "California — Sazón Digital"
-                },
-                "price": 18,
-                "price_range": {
-                  "id": "1df8cce0-f826-43c9-9ead-0b87f6c02a91",
-                  "name": "Makis",
-                  "entries": [
-                    {
-                      "qty": 12,
-                      "price": 18
-                    },
-                    {
-                      "qty": 24,
-                      "price": 33
-                    },
-                    {
-                      "qty": 36,
-                      "price": 49
-                    },
-                    {
-                      "qty": 48,
-                      "price": 63
-                    }
-                  ],
-                  "min_price": 18,
-                  "max_price": 63,
-                  "units_label": {
-                    "one": "Unidad",
-                    "other": "Unidades"
-                  }
-                },
-                "qty_label": null,
-                "is_recommended": false,
-                "is_hidden": false,
-                "category_id": "b93ca21c-70c0-4aa9-b56f-44d4a11ba15b"
-              },
-              {
-                "id": "fa9e4aab-2348-4ee0-b37e-f3e0384def3b",
-                "name": "Banana",
-                "description": "Relleno de queso crema y langostino. Cubierto con plátano maduro frito y salsa Tare o maracuyá.",
-                "image": {
-                  "url": "https://picsum.photos/seed/product_fa9e4aab-2348-4ee0-b37e-f3e0384def3b/800/600",
-                  "alt": "Banana — Sazón Digital"
-                },
-                "price": 18,
-                "price_range": {
-                  "id": "1df8cce0-f826-43c9-9ead-0b87f6c02a91",
-                  "name": "Makis",
-                  "entries": [
-                    {
-                      "qty": 12,
-                      "price": 18
-                    },
-                    {
-                      "qty": 24,
-                      "price": 33
-                    },
-                    {
-                      "qty": 36,
-                      "price": 49
-                    },
-                    {
-                      "qty": 48,
-                      "price": 63
-                    }
-                  ],
-                  "min_price": 18,
-                  "max_price": 63,
-                  "units_label": {
-                    "one": "Unidad",
-                    "other": "Unidades"
-                  }
-                },
-                "qty_label": null,
-                "is_recommended": false,
-                "is_hidden": false,
-                "category_id": "b93ca21c-70c0-4aa9-b56f-44d4a11ba15b"
-              },
-              {
-                "id": "c792c818-6eef-4296-87f5-67153a805ebb",
-                "name": "Baby Maki",
-                "description": "Relleno de queso crema y langostino. Cubierto de láminas de trucha y salsa Tare o maracuyá.",
-                "image": {
-                  "url": "https://picsum.photos/seed/product_c792c818-6eef-4296-87f5-67153a805ebb/800/600",
-                  "alt": "Baby Maki — Sazón Digital"
-                },
-                "price": 18,
-                "price_range": {
-                  "id": "1df8cce0-f826-43c9-9ead-0b87f6c02a91",
-                  "name": "Makis",
-                  "entries": [
-                    {
-                      "qty": 12,
-                      "price": 18
-                    },
-                    {
-                      "qty": 24,
-                      "price": 33
-                    },
-                    {
-                      "qty": 36,
-                      "price": 49
-                    },
-                    {
-                      "qty": 48,
-                      "price": 63
-                    }
-                  ],
-                  "min_price": 18,
-                  "max_price": 63,
-                  "units_label": {
-                    "one": "Unidad",
-                    "other": "Unidades"
-                  }
-                },
-                "qty_label": null,
-                "is_recommended": false,
-                "is_hidden": false,
-                "category_id": "b93ca21c-70c0-4aa9-b56f-44d4a11ba15b"
-              },
-              {
-                "id": "fc7f28e7-71f5-422f-8524-306c906597e9",
-                "name": "Olivo",
-                "description": "Relleno de langostino y palta. Cubierto de pulpo al olivo.",
-                "image": {
-                  "url": "https://picsum.photos/seed/product_fc7f28e7-71f5-422f-8524-306c906597e9/800/600",
-                  "alt": "Olivo — Sazón Digital"
-                },
-                "price": 18,
-                "price_range": {
-                  "id": "1df8cce0-f826-43c9-9ead-0b87f6c02a91",
-                  "name": "Makis",
-                  "entries": [
-                    {
-                      "qty": 12,
-                      "price": 18
-                    },
-                    {
-                      "qty": 24,
-                      "price": 33
-                    },
-                    {
-                      "qty": 36,
-                      "price": 49
-                    },
-                    {
-                      "qty": 48,
-                      "price": 63
-                    }
-                  ],
-                  "min_price": 18,
-                  "max_price": 63,
-                  "units_label": {
-                    "one": "Unidad",
-                    "other": "Unidades"
-                  }
-                },
-                "qty_label": null,
-                "is_recommended": false,
-                "is_hidden": false,
-                "category_id": "b93ca21c-70c0-4aa9-b56f-44d4a11ba15b"
-              },
-              {
-                "id": "8e2ca50c-5761-4636-8e69-854daf5180ad",
-                "name": "Parrillero",
-                "description": "Relleno de langostino, queso crema y palta. Cubierto de lomo y salsa chimichurri.",
-                "image": {
-                  "url": "https://picsum.photos/seed/product_8e2ca50c-5761-4636-8e69-854daf5180ad/800/600",
-                  "alt": "Parrillero — Sazón Digital"
-                },
-                "price": 18,
-                "price_range": {
-                  "id": "1df8cce0-f826-43c9-9ead-0b87f6c02a91",
-                  "name": "Makis",
-                  "entries": [
-                    {
-                      "qty": 12,
-                      "price": 18
-                    },
-                    {
-                      "qty": 24,
-                      "price": 33
-                    },
-                    {
-                      "qty": 36,
-                      "price": 49
-                    },
-                    {
-                      "qty": 48,
-                      "price": 63
-                    }
-                  ],
-                  "min_price": 18,
-                  "max_price": 63,
-                  "units_label": {
-                    "one": "Unidad",
-                    "other": "Unidades"
-                  }
-                },
-                "qty_label": null,
-                "is_recommended": false,
-                "is_hidden": false,
-                "category_id": "b93ca21c-70c0-4aa9-b56f-44d4a11ba15b"
-              },
-              {
-                "id": "c629f634-99c3-4320-b39a-41f876672b4d",
-                "name": "Maki Parmesano",
-                "description": "Relleno de palta y langostino frito. Cubierto de salsa parmesano y gotas de limón.",
-                "image": {
-                  "url": "https://picsum.photos/seed/product_c629f634-99c3-4320-b39a-41f876672b4d/800/600",
-                  "alt": "Maki Parmesano — Sazón Digital"
-                },
-                "price": 18,
-                "price_range": {
-                  "id": "1df8cce0-f826-43c9-9ead-0b87f6c02a91",
-                  "name": "Makis",
-                  "entries": [
-                    {
-                      "qty": 12,
-                      "price": 18
-                    },
-                    {
-                      "qty": 24,
-                      "price": 33
-                    },
-                    {
-                      "qty": 36,
-                      "price": 49
-                    },
-                    {
-                      "qty": 48,
-                      "price": 63
-                    }
-                  ],
-                  "min_price": 18,
-                  "max_price": 63,
-                  "units_label": {
-                    "one": "Unidad",
-                    "other": "Unidades"
-                  }
-                },
-                "qty_label": null,
-                "is_recommended": false,
-                "is_hidden": false,
-                "category_id": "b93ca21c-70c0-4aa9-b56f-44d4a11ba15b"
-              },
-              {
-                "id": "02fc4260-aeaa-461f-a044-db0caa5337f6",
-                "name": "Tempura",
-                "description": "Relleno de palta y langostino frito. Cubierto de salsa anticuchera y chalaquita.",
-                "image": {
-                  "url": "https://picsum.photos/seed/product_02fc4260-aeaa-461f-a044-db0caa5337f6/800/600",
-                  "alt": "Tempura — Sazón Digital"
-                },
-                "price": 18,
-                "price_range": {
-                  "id": "1df8cce0-f826-43c9-9ead-0b87f6c02a91",
-                  "name": "Makis",
-                  "entries": [
-                    {
-                      "qty": 12,
-                      "price": 18
-                    },
-                    {
-                      "qty": 24,
-                      "price": 33
-                    },
-                    {
-                      "qty": 36,
-                      "price": 49
-                    },
-                    {
-                      "qty": 48,
-                      "price": 63
-                    }
-                  ],
-                  "min_price": 18,
-                  "max_price": 63,
-                  "units_label": {
-                    "one": "Unidad",
-                    "other": "Unidades"
-                  }
-                },
-                "qty_label": null,
-                "is_recommended": false,
-                "is_hidden": false,
-                "category_id": "b93ca21c-70c0-4aa9-b56f-44d4a11ba15b"
-              },
-              {
-                "id": "62d54735-6c49-4b82-9ee2-e14f63de2c34",
-                "name": "roll de leche de tigre",
-                "description": "relleno de langostino  ,palta cubierto con hojas de lechuga y pescado fresco bañado con leche de tigre y finos cortes de camote \n",
-                "image": {
-                  "url": "",
-                  "alt": "roll de leche de tigre — Sazón Digital"
+                  "url": "https://res.cloudinary.com/dzdlyynhv/image/upload/v1784873250/tinyafood/xkyaehyo99xnzallsuaz.png",
+                  "alt": "Cuarto Casona"
                 },
                 "price": 18,
                 "price_range": null,
-                "qty_label": "12 piezas",
+                "qty_label": null,
+                "is_recommended": true,
+                "is_hidden": false,
+                "category_id": "cat-pollos-a-la-brasa"
+              },
+              {
+                "id": "p-medio-casona",
+                "name": "Medio Casona",
+                "description": "1/2 pollo + papas fritas + ensalada + crema",
+                "image": {
+                  "url": "https://res.cloudinary.com/dzdlyynhv/image/upload/v1784822646/tinyafood/rmuy1zxasnhxdjwjynxr.png",
+                  "alt": "Medio Casona"
+                },
+                "price": 33,
+                "price_range": null,
+                "qty_label": null,
                 "is_recommended": false,
                 "is_hidden": false,
-                "category_id": "b93ca21c-70c0-4aa9-b56f-44d4a11ba15b"
+                "category_id": "cat-pollos-a-la-brasa"
+              },
+              {
+                "id": "p-clasico-casona",
+                "name": "Clásico Casona",
+                "description": "1 pollo + papas fritas + ensalada + crema",
+                "image": {
+                  "url": "https://res.cloudinary.com/dzdlyynhv/image/upload/v1784819990/tinyafood/vfqf3exkwl7qnvqtmyd6.png",
+                  "alt": "Clásico Casona"
+                },
+                "price": 58,
+                "price_range": null,
+                "qty_label": null,
+                "is_recommended": false,
+                "is_hidden": false,
+                "category_id": "cat-pollos-a-la-brasa"
+              },
+              {
+                "id": "p-clasico-casona-bebida",
+                "name": "Clásico Casona + Bebida",
+                "description": "1 pollo + papas fritas + ensalada + jarra de bebida o Inca Kola 1 Lt.",
+                "image": {
+                  "url": "https://res.cloudinary.com/dzdlyynhv/image/upload/v1784820272/tinyafood/cg6nrkhzjmyobzhkcuxj.png",
+                  "alt": "Clásico Casona + Bebida"
+                },
+                "price": 65,
+                "price_range": null,
+                "qty_label": null,
+                "is_recommended": true,
+                "is_hidden": false,
+                "category_id": "cat-pollos-a-la-brasa"
               }
             ]
           }
@@ -567,70 +78,70 @@
         "id": "block-2",
         "categories": [
           {
-            "id": "5ab7bb62-43c0-45b5-92ca-9df00e2405ad",
-            "name": "Piqueos",
+            "id": "cat-combinaciones",
+            "name": "Combinaciones",
             "description": "",
             "block_id": "block-2",
             "products": [
               {
-                "id": "975a41d2-ed19-41d7-b843-037d76e17d53",
-                "name": "Gyozas",
-                "description": "Empanizado japonés relleno de pollo, carne o langostino (vapor/frito).",
+                "id": "p-mostro",
+                "name": "Mostro",
+                "description": "1/4 de pollo + papas + porción de chaufa + ensalada",
                 "image": {
-                  "url": "https://picsum.photos/seed/product_975a41d2-ed19-41d7-b843-037d76e17d53/800/600",
-                  "alt": "Gyozas — Sazón Digital"
+                  "url": "https://res.cloudinary.com/dzdlyynhv/image/upload/v1784274444/tinyafood/nvnlwmy2acjpm6eqjcct.png",
+                  "alt": "Mostro"
                 },
-                "price": 15,
+                "price": 20.9,
                 "price_range": null,
-                "qty_label": "8 unidades",
-                "is_recommended": false,
+                "qty_label": null,
+                "is_recommended": true,
                 "is_hidden": false,
-                "category_id": "5ab7bb62-43c0-45b5-92ca-9df00e2405ad"
+                "category_id": "cat-combinaciones"
               },
               {
-                "id": "2363be6f-ac9e-42ba-b341-2291a0406d65",
-                "name": "Torikatzu",
-                "description": "Filete de pollo apanado y frito, acompañado con arroz blanco, col y zanahoria rallada.",
+                "id": "p-salchibrasa",
+                "name": "Salchibrasa",
+                "description": "1/4 de pollo + papas fritas + hot dog ahumado + ensalada",
                 "image": {
-                  "url": "",
-                  "alt": "Torikatzu — Sazón Digital"
+                  "url": "https://res.cloudinary.com/dzdlyynhv/image/upload/v1784862238/tinyafood/qdlny6hrkrrmjc4ql15e.png",
+                  "alt": "Salchibrasa"
                 },
-                "price": 18,
+                "price": 20.9,
                 "price_range": null,
                 "qty_label": null,
                 "is_recommended": false,
                 "is_hidden": false,
-                "category_id": "5ab7bb62-43c0-45b5-92ca-9df00e2405ad"
+                "category_id": "cat-combinaciones"
               },
               {
-                "id": "c48a11ee-4e73-4e4c-abbf-1bf1ee4ed44b",
-                "name": "Ebi Furai",
-                "description": "Langostinos apanados con harina, huevo y panko, acompañado con fideos de arroz frito.",
+                "id": "p-a-lo-pobre",
+                "name": "A lo Pobre",
+                "description": "1/4 de pollo + papas + huevo frito + plátano frito + ensalada",
                 "image": {
-                  "url": "",
-                  "alt": "Ebi Furai — Sazón Digital"
+                  "url": "https://res.cloudinary.com/dzdlyynhv/image/upload/v1784821566/tinyafood/t06rrzfh7c850yzrtnuq.png",
+                  "alt": "A lo Pobre"
                 },
-                "price": 20,
+                "price": 20.9,
                 "price_range": null,
-                "qty_label": "8 unidades",
-                "is_recommended": true,
-                "is_hidden": false,
-                "category_id": "5ab7bb62-43c0-45b5-92ca-9df00e2405ad"
-              },
-              {
-                "id": "7963ddcd-a9f2-4218-a454-df1879237fec",
-                "name": "Taco Nikkei",
-                "description": "Tacos de wantan frito rellenos de tartar de pescado y cebolla acaramelizada.",
-                "image": {
-                  "url": "",
-                  "alt": "Taco Nikkei — Sazón Digital"
-                },
-                "price": 20,
-                "price_range": null,
-                "qty_label": "6 unidades",
+                "qty_label": null,
                 "is_recommended": false,
                 "is_hidden": false,
-                "category_id": "5ab7bb62-43c0-45b5-92ca-9df00e2405ad"
+                "category_id": "cat-combinaciones"
+              },
+              {
+                "id": "p-mostrito",
+                "name": "Mostrito",
+                "description": "1/8 de pollo + papas + porción de chaufa + ensalada (a partir de 2 platos)",
+                "image": {
+                  "url": "https://res.cloudinary.com/dzdlyynhv/image/upload/v1784822113/tinyafood/aueqmepj6fl2oqtfgmyq.png",
+                  "alt": "Mostrito"
+                },
+                "price": 14,
+                "price_range": null,
+                "qty_label": null,
+                "is_recommended": false,
+                "is_hidden": false,
+                "category_id": "cat-combinaciones"
               }
             ]
           }
@@ -640,276 +151,108 @@
         "id": "block-3",
         "categories": [
           {
-            "id": "e74e6d2d-4a21-417e-b350-6bb0f2add877",
-            "name": "Alitas",
+            "id": "cat-broster",
+            "name": "Broster",
             "description": "",
             "block_id": "block-3",
             "products": [
               {
-                "id": "6fdefe5a-517a-4314-b0bb-ca78ab62c542",
-                "name": "Alitas Acevichado",
-                "description": "Alitas de pollo fritas en salsa Acevichado.",
+                "id": "p-combo-individual",
+                "name": "Combo Individual",
+                "description": "1 presa + papas + ensalada y cremas (pecho-ala-pierna-entrepierna?",
                 "image": {
-                  "url": "https://picsum.photos/seed/product_6fdefe5a-517a-4314-b0bb-ca78ab62c542/800/600",
-                  "alt": "Alitas Acevichado — Sazón Digital"
+                  "url": "https://res.cloudinary.com/dzdlyynhv/image/upload/v1784864452/tinyafood/icsvxa9w8pcvgizp92xx.png",
+                  "alt": "Combo Individual"
                 },
-                "price": 17,
-                "price_range": {
-                  "id": "7cd0cbe1-9815-45c1-8798-e5ddec2f2c6f",
-                  "name": "Alitas",
-                  "entries": [
-                    {
-                      "qty": 6,
-                      "price": 17
-                    },
-                    {
-                      "qty": 12,
-                      "price": 32
-                    },
-                    {
-                      "qty": 18,
-                      "price": 46
-                    }
-                  ],
-                  "min_price": 17,
-                  "max_price": 46,
-                  "units_label": {
-                    "one": "Unidad",
-                    "other": "Unidades"
-                  }
-                },
-                "qty_label": null,
-                "is_recommended": true,
-                "is_hidden": false,
-                "category_id": "e74e6d2d-4a21-417e-b350-6bb0f2add877"
-              },
-              {
-                "id": "d7d4a512-7156-4eae-aeda-401e41277c8e",
-                "name": "Alitas BBQ",
-                "description": "Alitas de pollo fritas en salsa BBQ.",
-                "image": {
-                  "url": "https://picsum.photos/seed/product_d7d4a512-7156-4eae-aeda-401e41277c8e/800/600",
-                  "alt": "Alitas BBQ — Sazón Digital"
-                },
-                "price": 17,
-                "price_range": {
-                  "id": "7cd0cbe1-9815-45c1-8798-e5ddec2f2c6f",
-                  "name": "Alitas",
-                  "entries": [
-                    {
-                      "qty": 6,
-                      "price": 17
-                    },
-                    {
-                      "qty": 12,
-                      "price": 32
-                    },
-                    {
-                      "qty": 18,
-                      "price": 46
-                    }
-                  ],
-                  "min_price": 17,
-                  "max_price": 46,
-                  "units_label": {
-                    "one": "Unidad",
-                    "other": "Unidades"
-                  }
-                },
-                "qty_label": null,
-                "is_recommended": true,
-                "is_hidden": false,
-                "category_id": "e74e6d2d-4a21-417e-b350-6bb0f2add877"
-              },
-              {
-                "id": "f5463cb4-8298-409d-afcc-b85e81e63c79",
-                "name": "Alitas Buffalo",
-                "description": "Alitas de pollo fritas en salsa Buffalo.",
-                "image": {
-                  "url": "https://picsum.photos/seed/product_f5463cb4-8298-409d-afcc-b85e81e63c79/800/600",
-                  "alt": "Alitas Buffalo — Sazón Digital"
-                },
-                "price": 17,
-                "price_range": {
-                  "id": "7cd0cbe1-9815-45c1-8798-e5ddec2f2c6f",
-                  "name": "Alitas",
-                  "entries": [
-                    {
-                      "qty": 6,
-                      "price": 17
-                    },
-                    {
-                      "qty": 12,
-                      "price": 32
-                    },
-                    {
-                      "qty": 18,
-                      "price": 46
-                    }
-                  ],
-                  "min_price": 17,
-                  "max_price": 46,
-                  "units_label": {
-                    "one": "Unidad",
-                    "other": "Unidades"
-                  }
-                },
+                "price": 13,
+                "price_range": null,
                 "qty_label": null,
                 "is_recommended": false,
                 "is_hidden": false,
-                "category_id": "e74e6d2d-4a21-417e-b350-6bb0f2add877"
+                "category_id": "cat-broster"
               },
               {
-                "id": "73d62f9e-5c34-45b0-9587-bfcce3bbb807",
-                "name": "Alitas Charapita",
-                "description": "Alitas de pollo fritas en salsa Charapita",
+                "id": "p-combo-duo",
+                "name": "Combo Duo",
+                "description": "2 presas + papas + ensalada + arroz blanco y cremas",
                 "image": {
-                  "url": "https://picsum.photos/seed/product_73d62f9e-5c34-45b0-9587-bfcce3bbb807/800/600",
-                  "alt": "Alitas Charapita — Sazón Digital"
+                  "url": "https://res.cloudinary.com/dzdlyynhv/image/upload/v1784870399/tinyafood/z3zxbnn3f4uj1oauzwjr.png",
+                  "alt": "Combo Duo"
                 },
-                "price": 17,
-                "price_range": {
-                  "id": "7cd0cbe1-9815-45c1-8798-e5ddec2f2c6f",
-                  "name": "Alitas",
-                  "entries": [
-                    {
-                      "qty": 6,
-                      "price": 17
-                    },
-                    {
-                      "qty": 12,
-                      "price": 32
-                    },
-                    {
-                      "qty": 18,
-                      "price": 46
-                    }
-                  ],
-                  "min_price": 17,
-                  "max_price": 46,
-                  "units_label": {
-                    "one": "Unidad",
-                    "other": "Unidades"
-                  }
-                },
+                "price": 20,
+                "price_range": null,
                 "qty_label": null,
                 "is_recommended": false,
                 "is_hidden": false,
-                "category_id": "e74e6d2d-4a21-417e-b350-6bb0f2add877"
+                "category_id": "cat-broster"
               },
               {
-                "id": "353635a1-b774-4c83-9258-c3f6f1b02c1d",
-                "name": "Alitas Crispy",
-                "description": "Alitas de pollo fritas en salsa Crispy.",
+                "id": "p-salchi-broster",
+                "name": "Salchi Broster",
+                "description": "1 presa de broster + papas + hot dog + ensalada y cremas",
                 "image": {
-                  "url": "https://picsum.photos/seed/product_353635a1-b774-4c83-9258-c3f6f1b02c1d/800/600",
-                  "alt": "Alitas Crispy — Sazón Digital"
+                  "url": "https://res.cloudinary.com/dzdlyynhv/image/upload/v1784867925/tinyafood/pnsuuwu64sjzljwwdkym.png",
+                  "alt": "Salchi Broster"
                 },
                 "price": 17,
-                "price_range": {
-                  "id": "7cd0cbe1-9815-45c1-8798-e5ddec2f2c6f",
-                  "name": "Alitas",
-                  "entries": [
-                    {
-                      "qty": 6,
-                      "price": 17
-                    },
-                    {
-                      "qty": 12,
-                      "price": 32
-                    },
-                    {
-                      "qty": 18,
-                      "price": 46
-                    }
-                  ],
-                  "min_price": 17,
-                  "max_price": 46,
-                  "units_label": {
-                    "one": "Unidad",
-                    "other": "Unidades"
-                  }
-                },
+                "price_range": null,
                 "qty_label": null,
                 "is_recommended": false,
                 "is_hidden": false,
-                "category_id": "e74e6d2d-4a21-417e-b350-6bb0f2add877"
+                "category_id": "cat-broster"
               },
               {
-                "id": "7c8e2e1b-43db-485a-bf33-5d17404fde12",
-                "name": "Alitas Maracuyá",
-                "description": "Alitas de pollo fritas en salsa Maracuyá.",
+                "id": "p-broaster-mostrito",
+                "name": "Broaster Mostrito",
+                "description": "1 presa de broster + papas + ensalada + chaufa y cremas (pecho-ala-pierna-entrepierna)",
                 "image": {
-                  "url": "https://picsum.photos/seed/product_7c8e2e1b-43db-485a-bf33-5d17404fde12/800/600",
-                  "alt": "Alitas Maracuyá — Sazón Digital"
+                  "url": "https://res.cloudinary.com/dzdlyynhv/image/upload/v1784268883/tinyafood/aduigx7flgmrtlkicpcr.png",
+                  "alt": "Broaster Mostrito"
                 },
                 "price": 17,
-                "price_range": {
-                  "id": "7cd0cbe1-9815-45c1-8798-e5ddec2f2c6f",
-                  "name": "Alitas",
-                  "entries": [
-                    {
-                      "qty": 6,
-                      "price": 17
-                    },
-                    {
-                      "qty": 12,
-                      "price": 32
-                    },
-                    {
-                      "qty": 18,
-                      "price": 46
-                    }
-                  ],
-                  "min_price": 17,
-                  "max_price": 46,
-                  "units_label": {
-                    "one": "Unidad",
-                    "other": "Unidades"
-                  }
-                },
+                "price_range": null,
                 "qty_label": null,
                 "is_recommended": false,
                 "is_hidden": false,
-                "category_id": "e74e6d2d-4a21-417e-b350-6bb0f2add877"
-              },
+                "category_id": "cat-broster"
+              }
+            ]
+          },
+          {
+            "id": "cat-chifa",
+            "name": "Chifa",
+            "description": "",
+            "block_id": "block-3",
+            "products": [
               {
-                "id": "745c942e-8091-4b3e-86cc-4c51c7ba83d1",
-                "name": "Alitas Maracuyá Hot",
-                "description": "Alitas de pollo fritas en salsa Maracuyá Hot.",
+                "id": "p-arroz-chaufa",
+                "name": "Arroz Chaufa",
+                "description": "",
                 "image": {
-                  "url": "https://picsum.photos/seed/product_745c942e-8091-4b3e-86cc-4c51c7ba83d1/800/600",
-                  "alt": "Alitas Maracuyá Hot — Sazón Digital"
+                  "url": "https://res.cloudinary.com/dzdlyynhv/image/upload/v1784825755/tinyafood/hp0ycw1zfhprte4qcggn.png",
+                  "alt": "Arroz Chaufa"
                 },
-                "price": 17,
-                "price_range": {
-                  "id": "7cd0cbe1-9815-45c1-8798-e5ddec2f2c6f",
-                  "name": "Alitas",
-                  "entries": [
-                    {
-                      "qty": 6,
-                      "price": 17
-                    },
-                    {
-                      "qty": 12,
-                      "price": 32
-                    },
-                    {
-                      "qty": 18,
-                      "price": 46
-                    }
-                  ],
-                  "min_price": 17,
-                  "max_price": 46,
-                  "units_label": {
-                    "one": "Unidad",
-                    "other": "Unidades"
-                  }
-                },
+                "price": 13,
+                "price_range": null,
                 "qty_label": null,
                 "is_recommended": false,
                 "is_hidden": false,
-                "category_id": "e74e6d2d-4a21-417e-b350-6bb0f2add877"
+                "category_id": "cat-chifa"
+              },
+              {
+                "id": "p-aeropuerto",
+                "name": "Aeropuerto",
+                "description": "",
+                "image": {
+                  "url": "https://res.cloudinary.com/dzdlyynhv/image/upload/v1784826249/tinyafood/ke36b3ij9w6bj5jdfbsk.png",
+                  "alt": "Aeropuerto"
+                },
+                "price": 15,
+                "price_range": null,
+                "qty_label": null,
+                "is_recommended": false,
+                "is_hidden": false,
+                "category_id": "cat-chifa"
               }
             ]
           }
@@ -919,85 +262,250 @@
         "id": "block-4",
         "categories": [
           {
-            "id": "56aa5fa3-b7d6-48cf-8368-d0c341bdd486",
-            "name": "Bebidas",
+            "id": "cat-alitas",
+            "name": "Alitas",
             "description": "",
             "block_id": "block-4",
             "products": [
               {
-                "id": "dde4beef-06d3-46e8-95f0-bcda51a79c19",
-                "name": "Inca Kola",
+                "id": "p-alitas-broster",
+                "name": "Alitas Broster",
                 "description": "",
                 "image": {
-                  "url": "",
-                  "alt": "Inca Kola — Sazón Digital"
+                  "url": "https://res.cloudinary.com/dzdlyynhv/image/upload/v1784280579/tinyafood/kzphdqclxfrj7f9zfkkr.png",
+                  "alt": "Alitas Broster"
                 },
-                "price": 4,
-                "price_range": null,
-                "qty_label": "600 ml",
-                "is_recommended": false,
-                "is_hidden": false,
-                "category_id": "56aa5fa3-b7d6-48cf-8368-d0c341bdd486"
-              },
-              {
-                "id": "8a0d7d2a-ed83-4a6d-8834-9897eadd97fe",
-                "name": "Coca-Cola",
-                "description": "",
-                "image": {
-                  "url": "",
-                  "alt": "Coca-Cola — Sazón Digital"
+                "price": 19,
+                "price_range": {
+                  "id": "pr-alitas-broster",
+                  "units_label": {
+                    "one": "Unidad",
+                    "other": "Unidades"
+                  },
+                  "entries": [
+                    {
+                      "qty": 6,
+                      "price": 19,
+                      "bonus": "Porción de papas nativas"
+                    },
+                    {
+                      "qty": 12,
+                      "price": 34,
+                      "bonus": "porción de papas nativas"
+                    },
+                    {
+                      "qty": 18,
+                      "price": 50,
+                      "bonus": "porción de papas nativas"
+                    }
+                  ],
+                  "min_price": 19,
+                  "max_price": 50
                 },
-                "price": 4,
-                "price_range": null,
-                "qty_label": "600 ml",
-                "is_recommended": false,
-                "is_hidden": false,
-                "category_id": "56aa5fa3-b7d6-48cf-8368-d0c341bdd486"
-              },
-              {
-                "id": "ac082679-5584-4632-9683-94f1f125cda4",
-                "name": "Pepsi",
-                "description": "",
-                "image": {
-                  "url": "",
-                  "alt": "Pepsi — Sazón Digital"
-                },
-                "price": 2,
-                "price_range": null,
-                "qty_label": "350 ml",
-                "is_recommended": false,
-                "is_hidden": false,
-                "category_id": "56aa5fa3-b7d6-48cf-8368-d0c341bdd486"
-              },
-              {
-                "id": "a156cd15-5016-4548-9d16-c168514b156c",
-                "name": "Agua Cielo",
-                "description": "",
-                "image": {
-                  "url": "",
-                  "alt": "Agua Cielo — Sazón Digital"
-                },
-                "price": 3,
-                "price_range": null,
-                "qty_label": "500 ml",
-                "is_recommended": false,
-                "is_hidden": false,
-                "category_id": "56aa5fa3-b7d6-48cf-8368-d0c341bdd486"
-              },
-              {
-                "id": "46a2f770-3235-4999-bf20-4caa1cd9a8a8",
-                "name": "Gordita",
-                "description": "",
-                "image": {
-                  "url": "",
-                  "alt": "Gordita — Sazón Digital"
-                },
-                "price": 6,
-                "price_range": null,
                 "qty_label": null,
                 "is_recommended": false,
                 "is_hidden": false,
-                "category_id": "56aa5fa3-b7d6-48cf-8368-d0c341bdd486"
+                "category_id": "cat-alitas"
+              },
+              {
+                "id": "p-alitas-acevichadas",
+                "name": "Alitas Acevichadas",
+                "description": "",
+                "image": {
+                  "url": "https://res.cloudinary.com/dzdlyynhv/image/upload/v1784280064/tinyafood/fwgo8wet9v56tx9ecayn.png",
+                  "alt": "Alitas Acevichadas"
+                },
+                "price": 19,
+                "price_range": {
+                  "id": "pr-alitas-acevichadas",
+                  "units_label": {
+                    "one": "Unidad",
+                    "other": "Unidades"
+                  },
+                  "entries": [
+                    {
+                      "qty": 6,
+                      "price": 19,
+                      "bonus": "papas fritas"
+                    },
+                    {
+                      "qty": 12,
+                      "price": 34,
+                      "bonus": "papas fritas"
+                    },
+                    {
+                      "qty": 18,
+                      "price": 50,
+                      "bonus": "papas fritas"
+                    }
+                  ],
+                  "min_price": 19,
+                  "max_price": 50
+                },
+                "qty_label": null,
+                "is_recommended": true,
+                "is_hidden": false,
+                "category_id": "cat-alitas"
+              },
+              {
+                "id": "p-alitas-bufalo",
+                "name": "Alitas Bufalo",
+                "description": "",
+                "image": {
+                  "url": "https://res.cloudinary.com/dzdlyynhv/image/upload/v1784281032/tinyafood/fdrfzprsduhji7k9ay3m.png",
+                  "alt": "Alitas Bufalo"
+                },
+                "price": 19,
+                "price_range": {
+                  "id": "pr-alitas-bufalo",
+                  "units_label": {
+                    "one": "Unidad",
+                    "other": "Unidades"
+                  },
+                  "entries": [
+                    {
+                      "qty": 6,
+                      "price": 19,
+                      "bonus": "papas fritas"
+                    },
+                    {
+                      "qty": 12,
+                      "price": 34,
+                      "bonus": "papas fritas"
+                    },
+                    {
+                      "qty": 18,
+                      "price": 50,
+                      "bonus": "papas fritas"
+                    }
+                  ],
+                  "min_price": 19,
+                  "max_price": 50
+                },
+                "qty_label": null,
+                "is_recommended": false,
+                "is_hidden": false,
+                "category_id": "cat-alitas"
+              },
+              {
+                "id": "p-alitas-bbq",
+                "name": "Alitas BBQ",
+                "description": "",
+                "image": {
+                  "url": "https://res.cloudinary.com/dzdlyynhv/image/upload/v1784280374/tinyafood/i7pp6lj8sb5bfbqjx8dc.png",
+                  "alt": "Alitas BBQ"
+                },
+                "price": 19,
+                "price_range": {
+                  "id": "pr-alitas-bbq",
+                  "units_label": {
+                    "one": "Unidad",
+                    "other": "Unidades"
+                  },
+                  "entries": [
+                    {
+                      "qty": 6,
+                      "price": 19,
+                      "bonus": "papas fritas"
+                    },
+                    {
+                      "qty": 12,
+                      "price": 34,
+                      "bonus": "papas fritas"
+                    },
+                    {
+                      "qty": 18,
+                      "price": 50,
+                      "bonus": "papas fritas"
+                    }
+                  ],
+                  "min_price": 19,
+                  "max_price": 50
+                },
+                "qty_label": null,
+                "is_recommended": false,
+                "is_hidden": false,
+                "category_id": "cat-alitas"
+              },
+              {
+                "id": "p-alitas-maracuya",
+                "name": "Alitas Maracuyá",
+                "description": "",
+                "image": {
+                  "url": "https://res.cloudinary.com/dzdlyynhv/image/upload/v1784281056/tinyafood/yh18sxsjc0ple2hwb6qy.png",
+                  "alt": "Alitas Maracuyá"
+                },
+                "price": 19,
+                "price_range": {
+                  "id": "pr-alitas-maracuya",
+                  "units_label": {
+                    "one": "Unidad",
+                    "other": "Unidades"
+                  },
+                  "entries": [
+                    {
+                      "qty": 6,
+                      "price": 19,
+                      "bonus": "papas fritas"
+                    },
+                    {
+                      "qty": 12,
+                      "price": 34,
+                      "bonus": "papas fritas"
+                    },
+                    {
+                      "qty": 18,
+                      "price": 50,
+                      "bonus": "papas fritas"
+                    }
+                  ],
+                  "min_price": 19,
+                  "max_price": 50
+                },
+                "qty_label": null,
+                "is_recommended": false,
+                "is_hidden": false,
+                "category_id": "cat-alitas"
+              },
+              {
+                "id": "p-alitas-kola-wing",
+                "name": "Alitas Kola Wing",
+                "description": "",
+                "image": {
+                  "url": "https://res.cloudinary.com/dzdlyynhv/image/upload/v1784281091/tinyafood/rt6srwxpi6zlbmnt5vi6.png",
+                  "alt": "Alitas Kola Wing"
+                },
+                "price": 19,
+                "price_range": {
+                  "id": "pr-alitas-kola-wing",
+                  "units_label": {
+                    "one": "Unidad",
+                    "other": "Unidades"
+                  },
+                  "entries": [
+                    {
+                      "qty": 6,
+                      "price": 19,
+                      "bonus": "papas fritas"
+                    },
+                    {
+                      "qty": 12,
+                      "price": 34,
+                      "bonus": "papas fritas"
+                    },
+                    {
+                      "qty": 18,
+                      "price": 50,
+                      "bonus": "papas fritas"
+                    }
+                  ],
+                  "min_price": 19,
+                  "max_price": 50
+                },
+                "qty_label": null,
+                "is_recommended": false,
+                "is_hidden": false,
+                "category_id": "cat-alitas"
               }
             ]
           }
@@ -1007,40 +515,70 @@
         "id": "block-5",
         "categories": [
           {
-            "id": "b9668118-9669-4854-b47a-7b62e8f81206",
-            "name": "Bebidas Chinas",
+            "id": "cat-salchipapas",
+            "name": "Salchipapas",
             "description": "",
             "block_id": "block-5",
             "products": [
               {
-                "id": "89c6f1f6-447f-41dd-aa4a-31a05b9f3780",
-                "name": "Bebidas china 1",
-                "description": "Latas importadas",
+                "id": "p-salchipapa-clasica",
+                "name": "Salchipapa Clásica",
+                "description": "Porción de papas + hot dog ahumado + cremas",
                 "image": {
-                  "url": "",
-                  "alt": "Bebidas china 1 — Sazón Digital"
+                  "url": "https://res.cloudinary.com/dzdlyynhv/image/upload/v1784313280/tinyafood/xhnrh2i6a5a6a7ir3rvo.png",
+                  "alt": "Salchipapa Clásica"
                 },
-                "price": 3,
+                "price": 12,
                 "price_range": null,
-                "qty_label": "lata",
+                "qty_label": null,
                 "is_recommended": false,
                 "is_hidden": false,
-                "category_id": "b9668118-9669-4854-b47a-7b62e8f81206"
+                "category_id": "cat-salchipapas"
               },
               {
-                "id": "d120b142-1f34-4fa8-8e6e-3b4fa756fd3c",
-                "name": "Bebidas china 2",
-                "description": "Latas importadas",
+                "id": "p-salchipapa-especial",
+                "name": "Salchipapa Especial",
+                "description": "Porción de papas + hot dog ahumado + huevo frito + cremas",
                 "image": {
-                  "url": "",
-                  "alt": "Bebidas china 2 — Sazón Digital"
+                  "url": "https://res.cloudinary.com/dzdlyynhv/image/upload/v1784313304/tinyafood/z1ovptuojnrhsc4zillt.png",
+                  "alt": "Salchipapa Especial"
                 },
-                "price": 3,
+                "price": 14,
                 "price_range": null,
-                "qty_label": "lata",
+                "qty_label": null,
                 "is_recommended": false,
                 "is_hidden": false,
-                "category_id": "b9668118-9669-4854-b47a-7b62e8f81206"
+                "category_id": "cat-salchipapas"
+              },
+              {
+                "id": "p-salchipapa-a-lo-pobre",
+                "name": "Salchipapa a lo Pobre",
+                "description": "Porción de papas + hot dog + huevo frito + plátano frito + cremas",
+                "image": {
+                  "url": "https://res.cloudinary.com/dzdlyynhv/image/upload/v1784313329/tinyafood/obpjqeae55wziuinwmlz.png",
+                  "alt": "Salchipapa a lo Pobre"
+                },
+                "price": 16,
+                "price_range": null,
+                "qty_label": null,
+                "is_recommended": false,
+                "is_hidden": false,
+                "category_id": "cat-salchipapas"
+              },
+              {
+                "id": "p-salchipapa-casona",
+                "name": "Salchipapa Casona",
+                "description": "Porción de papas + hot dog ahumado + huevo frito + plátano frito + cremas",
+                "image": {
+                  "url": "https://res.cloudinary.com/dzdlyynhv/image/upload/v1784313367/tinyafood/ectmgr9gkma0u29knq92.png",
+                  "alt": "Salchipapa Casona"
+                },
+                "price": 18,
+                "price_range": null,
+                "qty_label": null,
+                "is_recommended": false,
+                "is_hidden": false,
+                "category_id": "cat-salchipapas"
               }
             ]
           }
@@ -1050,145 +588,796 @@
         "id": "block-6",
         "categories": [
           {
-            "id": "192a2192-c9b8-4525-bf31-a529e3bbdf7d",
-            "name": "Cócteles",
+            "id": "cat-cocteles-clasicos",
+            "name": "Cocteles Clasicos",
             "description": "",
             "block_id": "block-6",
             "products": [
               {
-                "id": "88d0bdd0-b316-41c5-b762-9f245b3ae8c4",
+                "id": "p-mojito-de-fresa",
+                "name": "Mojito de fresa",
+                "description": "",
+                "image": {
+                  "url": "/placeholder.svg",
+                  "alt": "Mojito de fresa"
+                },
+                "price": 15,
+                "price_range": null,
+                "qty_label": null,
+                "is_recommended": false,
+                "is_hidden": false,
+                "category_id": "cat-cocteles-clasicos"
+              },
+              {
+                "id": "p-pisco-sour",
+                "name": "Pisco Sour",
+                "description": "",
+                "image": {
+                  "url": "https://res.cloudinary.com/dzdlyynhv/image/upload/v1784570231/tinyafood/ood6v2h8vpkd8actgqbw.png",
+                  "alt": "Pisco Sour"
+                },
+                "price": 14,
+                "price_range": null,
+                "qty_label": null,
+                "is_recommended": true,
+                "is_hidden": false,
+                "category_id": "cat-cocteles-clasicos"
+              },
+              {
+                "id": "p-maracuya-sour",
+                "name": "Maracuyá sour",
+                "description": "",
+                "image": {
+                  "url": "https://res.cloudinary.com/dzdlyynhv/image/upload/v1784909790/tinyafood/m1apf1msdtnidr3sgchi.png",
+                  "alt": "Maracuyá sour"
+                },
+                "price": 15,
+                "price_range": null,
+                "qty_label": null,
+                "is_recommended": false,
+                "is_hidden": false,
+                "category_id": "cat-cocteles-clasicos"
+              },
+              {
+                "id": "p-algarrobina",
+                "name": "Algarrobina",
+                "description": "",
+                "image": {
+                  "url": "https://res.cloudinary.com/dzdlyynhv/image/upload/v1784569282/tinyafood/ws4wrqlih4lwafbyrins.png",
+                  "alt": "Algarrobina"
+                },
+                "price": 15,
+                "price_range": null,
+                "qty_label": null,
+                "is_recommended": false,
+                "is_hidden": false,
+                "category_id": "cat-cocteles-clasicos"
+              },
+              {
+                "id": "p-chilcano",
+                "name": "Chilcano",
+                "description": "",
+                "image": {
+                  "url": "https://res.cloudinary.com/dzdlyynhv/image/upload/v1784570322/tinyafood/fou0djhzsfffdrcojoax.png",
+                  "alt": "Chilcano"
+                },
+                "price": 12,
+                "price_range": null,
+                "qty_label": null,
+                "is_recommended": false,
+                "is_hidden": false,
+                "category_id": "cat-cocteles-clasicos"
+              },
+              {
+                "id": "p-machu-picchu",
+                "name": "Machu Picchu",
+                "description": "",
+                "image": {
+                  "url": "https://res.cloudinary.com/dzdlyynhv/image/upload/v1784614401/tinyafood/su2xbvdk8svw7ob2clez.png",
+                  "alt": "Machu Picchu"
+                },
+                "price": 15,
+                "price_range": null,
+                "qty_label": null,
+                "is_recommended": false,
+                "is_hidden": false,
+                "category_id": "cat-cocteles-clasicos"
+              },
+              {
+                "id": "p-limonada-de-hierba-luisa",
+                "name": "Limonada de Hierba Luisa",
+                "description": "Sin alcohol",
+                "image": {
+                  "url": "/placeholder.svg",
+                  "alt": "Limonada de Hierba Luisa"
+                },
+                "price": 10,
+                "price_range": null,
+                "qty_label": null,
+                "is_recommended": false,
+                "is_hidden": false,
+                "category_id": "cat-cocteles-clasicos"
+              },
+              {
+                "id": "p-pina-colada",
+                "name": "Piña colada",
+                "description": "Sin alcohol",
+                "image": {
+                  "url": "/placeholder.svg",
+                  "alt": "Piña colada"
+                },
+                "price": 12,
+                "price_range": null,
+                "qty_label": null,
+                "is_recommended": false,
+                "is_hidden": false,
+                "category_id": "cat-cocteles-clasicos"
+              },
+              {
+                "id": "p-biblia",
+                "name": "Biblia",
+                "description": "Piña, crema de coco y limón. (Sin alcohol)",
+                "image": {
+                  "url": "https://res.cloudinary.com/dzdlyynhv/image/upload/v1784569262/tinyafood/ibr4a5hasjl93w0cn2ca.png",
+                  "alt": "Biblia"
+                },
+                "price": 12,
+                "price_range": null,
+                "qty_label": null,
+                "is_recommended": false,
+                "is_hidden": false,
+                "category_id": "cat-cocteles-clasicos"
+              },
+              {
+                "id": "p-copa-de-sangria",
+                "name": "Copa de Sangría",
+                "description": "Vino tinto, frutas frescas y jugo de frutas.",
+                "image": {
+                  "url": "https://res.cloudinary.com/dzdlyynhv/image/upload/v1784909064/tinyafood/d0ucxhrods8ts8xfbwh8.png",
+                  "alt": "Copa de Sangría"
+                },
+                "price": 12,
+                "price_range": null,
+                "qty_label": null,
+                "is_recommended": false,
+                "is_hidden": false,
+                "category_id": "cat-cocteles-clasicos"
+              },
+              {
+                "id": "p-jarra-de-sangria",
+                "name": "Jarra de Sangría",
+                "description": "Vino tinto, frutas frescas y jugo de frutas.",
+                "image": {
+                  "url": "/placeholder.svg",
+                  "alt": "Jarra de Sangría"
+                },
+                "price": 35,
+                "price_range": null,
+                "qty_label": null,
+                "is_recommended": false,
+                "is_hidden": false,
+                "category_id": "cat-cocteles-clasicos"
+              },
+              {
+                "id": "p-santiago-queirolo",
+                "name": "Santiago Queirolo",
+                "description": "",
+                "image": {
+                  "url": "https://res.cloudinary.com/dzdlyynhv/image/upload/v1784566951/tinyafood/gx0rkzhz9xpobwq0trgi.png",
+                  "alt": "Santiago Queirolo"
+                },
+                "price": 35,
+                "price_range": null,
+                "qty_label": null,
+                "is_recommended": false,
+                "is_hidden": false,
+                "category_id": "cat-cocteles-clasicos"
+              },
+              {
+                "id": "p-piscina",
+                "name": "Piscina",
+                "description": "",
+                "image": {
+                  "url": "https://res.cloudinary.com/dzdlyynhv/image/upload/v1784910476/tinyafood/ro2k8zosjk2epexbmuch.png",
+                  "alt": "Piscina"
+                },
+                "price": 15,
+                "price_range": null,
+                "qty_label": null,
+                "is_recommended": false,
+                "is_hidden": false,
+                "category_id": "cat-cocteles-clasicos"
+              },
+              {
+                "id": "p-perfecto-amor",
+                "name": "Perfecto amor",
+                "description": "",
+                "image": {
+                  "url": "/placeholder.svg",
+                  "alt": "Perfecto amor"
+                },
+                "price": 15,
+                "price_range": null,
+                "qty_label": null,
+                "is_recommended": false,
+                "is_hidden": false,
+                "category_id": "cat-cocteles-clasicos"
+              },
+              {
+                "id": "p-daiquiri-de-durazno",
+                "name": "Daiquiri de durazno",
+                "description": "",
+                "image": {
+                  "url": "https://res.cloudinary.com/dzdlyynhv/image/upload/v1784820798/tinyafood/hovaokewt9wjr20wa5py.png",
+                  "alt": "Daiquiri de durazno"
+                },
+                "price": 15,
+                "price_range": null,
+                "qty_label": null,
+                "is_recommended": false,
+                "is_hidden": false,
+                "category_id": "cat-cocteles-clasicos"
+              },
+              {
+                "id": "p-daiquiri-de-fresa",
+                "name": "Daiquiri de fresa",
+                "description": "",
+                "image": {
+                  "url": "/placeholder.svg",
+                  "alt": "Daiquiri de fresa"
+                },
+                "price": 15,
+                "price_range": null,
+                "qty_label": null,
+                "is_recommended": false,
+                "is_hidden": false,
+                "category_id": "cat-cocteles-clasicos"
+              },
+              {
+                "id": "p-cuba-libre",
+                "name": "Cuba libre",
+                "description": "",
+                "image": {
+                  "url": "https://res.cloudinary.com/dzdlyynhv/image/upload/v1784909530/tinyafood/ewyapiscvzcilq4dhaeb.png",
+                  "alt": "Cuba libre"
+                },
+                "price": 12,
+                "price_range": null,
+                "qty_label": null,
+                "is_recommended": false,
+                "is_hidden": false,
+                "category_id": "cat-cocteles-clasicos"
+              },
+              {
+                "id": "p-mojito-clasico",
+                "name": "Mojito Clásico",
+                "description": "Ron",
+                "image": {
+                  "url": "https://res.cloudinary.com/dzdlyynhv/image/upload/v1784910960/tinyafood/ulxfyhmixtucdzwq3kdt.png",
+                  "alt": "Mojito Clásico"
+                },
+                "price": 12,
+                "price_range": null,
+                "qty_label": null,
+                "is_recommended": false,
+                "is_hidden": false,
+                "category_id": "cat-cocteles-clasicos"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "block-7",
+        "categories": [
+          {
+            "id": "cat-gaseosas",
+            "name": "Gaseosas",
+            "description": "",
+            "block_id": "block-7",
+            "products": [
+              {
+                "id": "p-inca-kola-personal",
+                "name": "Inca Kola Personal",
+                "description": "",
+                "image": {
+                  "url": "https://res.cloudinary.com/dzdlyynhv/image/upload/v1784311806/tinyafood/xqfn4ji78l32gaatq7cg.png",
+                  "alt": "Inca Kola Personal"
+                },
+                "price": 4.5,
+                "price_range": null,
+                "qty_label": null,
+                "is_recommended": true,
+                "is_hidden": false,
+                "category_id": "cat-gaseosas"
+              },
+              {
+                "id": "p-coca-cola-personal",
+                "name": "Coca Cola Personal",
+                "description": "Personal",
+                "image": {
+                  "url": "https://res.cloudinary.com/dzdlyynhv/image/upload/v1784312436/tinyafood/s7uhriflprr7wwuzn4ml.png",
+                  "alt": "Coca Cola Personal"
+                },
+                "price": 4,
+                "price_range": null,
+                "qty_label": null,
+                "is_recommended": true,
+                "is_hidden": false,
+                "category_id": "cat-gaseosas"
+              },
+              {
+                "id": "p-inca-kola-1-lt",
+                "name": "Inca Kola 1 Lt.",
+                "description": "",
+                "image": {
+                  "url": "https://res.cloudinary.com/dzdlyynhv/image/upload/v1784342471/tinyafood/ldxasocroowx4nk1fwad.png",
+                  "alt": "Inca Kola 1 Lt."
+                },
+                "price": 8,
+                "price_range": null,
+                "qty_label": null,
+                "is_recommended": false,
+                "is_hidden": false,
+                "category_id": "cat-gaseosas"
+              },
+              {
+                "id": "p-inca-kola-1-5-lts",
+                "name": "Inca Kola 1.5 Lts.",
+                "description": "",
+                "image": {
+                  "url": "https://res.cloudinary.com/dzdlyynhv/image/upload/v1784318462/tinyafood/afa37biwis000c7wueoc.png",
+                  "alt": "Inca Kola 1.5 Lts."
+                },
+                "price": 12,
+                "price_range": null,
+                "qty_label": null,
+                "is_recommended": false,
+                "is_hidden": false,
+                "category_id": "cat-gaseosas"
+              },
+              {
+                "id": "p-coca-cola-1-5-lts",
+                "name": "Coca Cola 1.5 Lts.",
+                "description": "",
+                "image": {
+                  "url": "https://res.cloudinary.com/dzdlyynhv/image/upload/v1784353876/tinyafood/ulhyzi230bwxjcap7pfn.png",
+                  "alt": "Coca Cola 1.5 Lts."
+                },
+                "price": 12,
+                "price_range": null,
+                "qty_label": null,
+                "is_recommended": false,
+                "is_hidden": false,
+                "category_id": "cat-gaseosas"
+              }
+            ]
+          },
+          {
+            "id": "cat-bebidas-calientes",
+            "name": "Bebidas Calientes",
+            "description": "",
+            "block_id": "block-7",
+            "products": [
+              {
+                "id": "p-anis",
+                "name": "Anís",
+                "description": "",
+                "image": {
+                  "url": "/placeholder.svg",
+                  "alt": "Anís"
+                },
+                "price": 3,
+                "price_range": null,
+                "qty_label": null,
+                "is_recommended": false,
+                "is_hidden": false,
+                "category_id": "cat-bebidas-calientes"
+              },
+              {
+                "id": "p-manzanilla",
+                "name": "Manzanilla",
+                "description": "",
+                "image": {
+                  "url": "/placeholder.svg",
+                  "alt": "Manzanilla"
+                },
+                "price": 3,
+                "price_range": null,
+                "qty_label": null,
+                "is_recommended": false,
+                "is_hidden": false,
+                "category_id": "cat-bebidas-calientes"
+              },
+              {
+                "id": "p-hierba-luisa",
+                "name": "Hierba Luisa",
+                "description": "",
+                "image": {
+                  "url": "/placeholder.svg",
+                  "alt": "Hierba Luisa"
+                },
+                "price": 3,
+                "price_range": null,
+                "qty_label": null,
+                "is_recommended": false,
+                "is_hidden": false,
+                "category_id": "cat-bebidas-calientes"
+              },
+              {
+                "id": "p-te-de-canela-y-clavo",
+                "name": "Té de canela y clavo",
+                "description": "",
+                "image": {
+                  "url": "/placeholder.svg",
+                  "alt": "Té de canela y clavo"
+                },
+                "price": 3,
+                "price_range": null,
+                "qty_label": null,
+                "is_recommended": false,
+                "is_hidden": false,
+                "category_id": "cat-bebidas-calientes"
+              },
+              {
+                "id": "p-cafe",
+                "name": "Café",
+                "description": "",
+                "image": {
+                  "url": "/placeholder.svg",
+                  "alt": "Café"
+                },
+                "price": 5,
+                "price_range": null,
+                "qty_label": null,
+                "is_recommended": false,
+                "is_hidden": false,
+                "category_id": "cat-bebidas-calientes"
+              }
+            ]
+          },
+          {
+            "id": "cat-bebidas",
+            "name": "Bebidas",
+            "description": "",
+            "block_id": "block-7",
+            "products": [
+              {
+                "id": "p-limonada-americana",
+                "name": "Limonada Americana",
+                "description": "",
+                "image": {
+                  "url": "https://res.cloudinary.com/dzdlyynhv/image/upload/v1784341012/tinyafood/m2mow2kfagptb3gdllfg.png",
+                  "alt": "Limonada Americana"
+                },
+                "price": 8,
+                "price_range": {
+                  "id": "pr-limonada-americana",
+                  "entries": [
+                    {
+                      "qty": 1,
+                      "price": 8,
+                      "label": "1/2 Jarra"
+                    },
+                    {
+                      "qty": 1,
+                      "price": 12,
+                      "label": "Jarra"
+                    }
+                  ],
+                  "min_price": 8,
+                  "max_price": 12
+                },
+                "qty_label": null,
+                "is_recommended": false,
+                "is_hidden": false,
+                "category_id": "cat-bebidas"
+              },
+              {
+                "id": "p-chicha-morada-1lt",
+                "name": "Chicha morada 1Lt",
+                "description": "",
+                "image": {
+                  "url": "https://res.cloudinary.com/dzdlyynhv/image/upload/v1784310831/tinyafood/kg5rjct9rvhqlxfu7nkc.png",
+                  "alt": "Chicha morada 1Lt"
+                },
+                "price": 8,
+                "price_range": {
+                  "id": "pr-chicha-morada-1lt",
+                  "entries": [
+                    {
+                      "qty": 1,
+                      "price": 8,
+                      "label": "1/2 Jarra"
+                    },
+                    {
+                      "qty": 1,
+                      "price": 14,
+                      "label": "1 Litro"
+                    }
+                  ],
+                  "min_price": 8,
+                  "max_price": 14
+                },
+                "qty_label": null,
+                "is_recommended": false,
+                "is_hidden": false,
+                "category_id": "cat-bebidas"
+              },
+              {
+                "id": "p-limonada-hawaiana",
+                "name": "Limonada Hawaiana",
+                "description": "",
+                "image": {
+                  "url": "https://res.cloudinary.com/dzdlyynhv/image/upload/v1784341931/tinyafood/n7oudbmrqaby20hdqnrd.png",
+                  "alt": "Limonada Hawaiana"
+                },
+                "price": 8,
+                "price_range": {
+                  "id": "pr-limonada-hawaiana",
+                  "entries": [
+                    {
+                      "qty": 1,
+                      "price": 8,
+                      "label": "1/2 Jarra"
+                    },
+                    {
+                      "qty": 1,
+                      "price": 14,
+                      "label": "Jarra"
+                    }
+                  ],
+                  "min_price": 8,
+                  "max_price": 14
+                },
+                "qty_label": null,
+                "is_recommended": false,
+                "is_hidden": false,
+                "category_id": "cat-bebidas"
+              },
+              {
+                "id": "p-limonada-de-hierba-luisa-2",
+                "name": "Limonada de Hierba Luisa",
+                "description": "",
+                "image": {
+                  "url": "https://res.cloudinary.com/dzdlyynhv/image/upload/v1784341743/tinyafood/sktlqrikmohk9iqwwvrd.png",
+                  "alt": "Limonada de Hierba Luisa"
+                },
+                "price": 8,
+                "price_range": {
+                  "id": "pr-limonada-de-hierba-luisa-2",
+                  "entries": [
+                    {
+                      "qty": 1,
+                      "price": 8,
+                      "label": "1/2 Jarra"
+                    },
+                    {
+                      "qty": 1,
+                      "price": 14,
+                      "label": "Jarra"
+                    }
+                  ],
+                  "min_price": 8,
+                  "max_price": 14
+                },
+                "qty_label": null,
+                "is_recommended": false,
+                "is_hidden": false,
+                "category_id": "cat-bebidas"
+              },
+              {
+                "id": "p-limonada-clasica",
+                "name": "Limonada Clásica",
+                "description": "",
+                "image": {
+                  "url": "https://res.cloudinary.com/dzdlyynhv/image/upload/v1784339497/tinyafood/ws8bqjfmfmhqqc7d5x4s.png",
+                  "alt": "Limonada Clásica"
+                },
+                "price": 7,
+                "price_range": {
+                  "id": "pr-limonada-clasica",
+                  "entries": [
+                    {
+                      "qty": 1,
+                      "price": 7,
+                      "label": "1/2 Jarra"
+                    },
+                    {
+                      "qty": 1,
+                      "price": 12,
+                      "label": "Jarra"
+                    }
+                  ],
+                  "min_price": 7,
+                  "max_price": 12
+                },
+                "qty_label": null,
+                "is_recommended": false,
+                "is_hidden": false,
+                "category_id": "cat-bebidas"
+              },
+              {
+                "id": "p-limonada-de-fresa",
+                "name": "Limonada de fresa",
+                "description": "",
+                "image": {
+                  "url": "https://res.cloudinary.com/dzdlyynhv/image/upload/v1784341585/tinyafood/u4325bn59n7wahzvn8b8.png",
+                  "alt": "Limonada de fresa"
+                },
+                "price": 8,
+                "price_range": {
+                  "id": "pr-limonada-de-fresa",
+                  "entries": [
+                    {
+                      "qty": 1,
+                      "price": 8,
+                      "label": "1/2 Jarra"
+                    },
+                    {
+                      "qty": 1,
+                      "price": 14,
+                      "label": "Jarra"
+                    }
+                  ],
+                  "min_price": 8,
+                  "max_price": 14
+                },
+                "qty_label": null,
+                "is_recommended": false,
+                "is_hidden": false,
+                "category_id": "cat-bebidas"
+              },
+              {
+                "id": "p-maracuya",
                 "name": "Maracuyá",
-                "description": "Ginger, limón, pisco",
+                "description": "",
                 "image": {
-                  "url": "",
-                  "alt": "Maracuyá — Sazón Digital"
+                  "url": "https://res.cloudinary.com/dzdlyynhv/image/upload/v1784313388/tinyafood/opghgxwjslqprducz2ao.png",
+                  "alt": "Maracuyá"
                 },
-                "price": 15,
-                "price_range": null,
-                "qty_label": "Vaso",
+                "price": 8,
+                "price_range": {
+                  "id": "pr-maracuya",
+                  "entries": [
+                    {
+                      "qty": 1,
+                      "price": 8,
+                      "label": "1/2 Jarra"
+                    },
+                    {
+                      "qty": 1,
+                      "price": 13,
+                      "label": "Jarra"
+                    }
+                  ],
+                  "min_price": 8,
+                  "max_price": 13
+                },
+                "qty_label": null,
                 "is_recommended": false,
                 "is_hidden": false,
-                "category_id": "192a2192-c9b8-4525-bf31-a529e3bbdf7d"
+                "category_id": "cat-bebidas"
               },
               {
-                "id": "f174c066-6f13-4c23-a773-db098bafb40c",
-                "name": "Limón",
-                "description": "Ginger, pisco, amargo de angostura, granadina.",
+                "id": "p-marcu-pina",
+                "name": "Marcu-piña",
+                "description": "",
                 "image": {
-                  "url": "",
-                  "alt": "Limón — Sazón Digital"
+                  "url": "https://res.cloudinary.com/dzdlyynhv/image/upload/v1784341948/tinyafood/cecmawqruady6leuk52e.png",
+                  "alt": "Marcu-piña"
                 },
-                "price": 15,
-                "price_range": null,
-                "qty_label": "Vaso",
+                "price": 8,
+                "price_range": {
+                  "id": "pr-marcu-pina",
+                  "entries": [
+                    {
+                      "qty": 1,
+                      "price": 8,
+                      "label": "1/2 Jarra"
+                    },
+                    {
+                      "qty": 1,
+                      "price": 14,
+                      "label": "Jarra"
+                    }
+                  ],
+                  "min_price": 8,
+                  "max_price": 14
+                },
+                "qty_label": null,
                 "is_recommended": false,
                 "is_hidden": false,
-                "category_id": "192a2192-c9b8-4525-bf31-a529e3bbdf7d"
+                "category_id": "cat-bebidas"
               },
               {
-                "id": "e003f8ef-e21b-41d9-9a11-7a7183fa823c",
-                "name": "La Peligrosa",
-                "description": "Maracuyá, limón, granadina, amargo de angostura, pisco.",
+                "id": "p-frozen",
+                "name": "Frozen",
+                "description": "",
                 "image": {
-                  "url": "",
-                  "alt": "La Peligrosa — Sazón Digital"
+                  "url": "https://res.cloudinary.com/dzdlyynhv/image/upload/v1784341425/tinyafood/hparjgdebcygyjquxdm3.png",
+                  "alt": "Frozen"
                 },
-                "price": 15,
-                "price_range": null,
-                "qty_label": "Vaso",
+                "price": 9,
+                "price_range": {
+                  "id": "pr-frozen",
+                  "entries": [
+                    {
+                      "qty": 1,
+                      "price": 9,
+                      "label": "1/2 Jarra"
+                    },
+                    {
+                      "qty": 1,
+                      "price": 16,
+                      "label": "Jarra"
+                    }
+                  ],
+                  "min_price": 9,
+                  "max_price": 16
+                },
+                "qty_label": null,
                 "is_recommended": false,
                 "is_hidden": false,
-                "category_id": "192a2192-c9b8-4525-bf31-a529e3bbdf7d"
+                "category_id": "cat-bebidas"
               },
               {
-                "id": "33b83ddd-8de4-48df-9355-2d15d9daed86",
-                "name": "Laguna Azul",
-                "description": "Curacao, amargo de angostura, pisco, ginger.",
+                "id": "p-cerveza-corona",
+                "name": "Cerveza Corona",
+                "description": "",
                 "image": {
-                  "url": "",
-                  "alt": "Laguna Azul — Sazón Digital"
+                  "url": "https://res.cloudinary.com/dzdlyynhv/image/upload/v1784310138/tinyafood/ad3f3txgemu1txrskmit.png",
+                  "alt": "Cerveza Corona"
                 },
-                "price": 15,
-                "price_range": null,
-                "qty_label": "Vaso",
+                "price": 8,
+                "price_range": {
+                  "id": "pr-cerveza-corona",
+                  "units_label": {
+                    "one": "Unidad",
+                    "other": "Unidades"
+                  },
+                  "entries": [
+                    {
+                      "qty": 1,
+                      "price": 8
+                    }
+                  ],
+                  "min_price": 8,
+                  "max_price": 8
+                },
+                "qty_label": null,
                 "is_recommended": false,
                 "is_hidden": false,
-                "category_id": "192a2192-c9b8-4525-bf31-a529e3bbdf7d"
+                "category_id": "cat-bebidas"
               },
               {
-                "id": "25e74875-7289-4f3e-a7bb-3e2106069197",
-                "name": "Día y Noche",
-                "description": "Maracuyá, limón, curacao, pisco, amargo de angostura.",
+                "id": "p-cerveza-heineken",
+                "name": "Cerveza Heineken",
+                "description": "",
                 "image": {
-                  "url": "",
-                  "alt": "Día y Noche — Sazón Digital"
+                  "url": "https://res.cloudinary.com/dzdlyynhv/image/upload/v1784329973/tinyafood/k7zr0ysgdaiwsrnhenqn.png",
+                  "alt": "Cerveza Heineken"
                 },
-                "price": 15,
-                "price_range": null,
-                "qty_label": "Vaso",
+                "price": 8,
+                "price_range": {
+                  "id": "pr-cerveza-heineken",
+                  "units_label": {
+                    "one": "Unidad",
+                    "other": "Unidades"
+                  },
+                  "entries": [
+                    {
+                      "qty": 1,
+                      "price": 8
+                    }
+                  ],
+                  "min_price": 8,
+                  "max_price": 8
+                },
+                "qty_label": null,
                 "is_recommended": false,
                 "is_hidden": false,
-                "category_id": "192a2192-c9b8-4525-bf31-a529e3bbdf7d"
-              },
-              {
-                "id": "0d078535-04dc-4129-a8a6-7a39d014ffde",
-                "name": "A lo Salvaje",
-                "description": "Menta, maracuyá, pisco, limón, ginger, amargo de angostura.",
-                "image": {
-                  "url": "",
-                  "alt": "A lo Salvaje — Sazón Digital"
-                },
-                "price": 15,
-                "price_range": null,
-                "qty_label": "Vaso",
-                "is_recommended": false,
-                "is_hidden": false,
-                "category_id": "192a2192-c9b8-4525-bf31-a529e3bbdf7d"
-              },
-              {
-                "id": "fb83544d-e27e-4f64-a0f7-e2ee2e9bd368",
-                "name": "Machupichu",
-                "description": "Cóctel destacado.",
-                "image": {
-                  "url": "",
-                  "alt": "Machupichu — Sazón Digital"
-                },
-                "price": 15,
-                "price_range": null,
-                "qty_label": "Vaso",
-                "is_recommended": true,
-                "is_hidden": false,
-                "category_id": "192a2192-c9b8-4525-bf31-a529e3bbdf7d"
-              },
-              {
-                "id": "96acda7a-6105-4a85-b88d-6fdd2c05d760",
-                "name": "Cara y Sello",
-                "description": "Cóctel destacado",
-                "image": {
-                  "url": "",
-                  "alt": "Cara y Sello — Sazón Digital"
-                },
-                "price": 15,
-                "price_range": null,
-                "qty_label": "Vaso",
-                "is_recommended": true,
-                "is_hidden": false,
-                "category_id": "192a2192-c9b8-4525-bf31-a529e3bbdf7d"
-              },
-              {
-                "id": "14ca21ae-96ac-4341-913d-05359a5b3f72",
-                "name": "La Diabla",
-                "description": "Cóctel destacado",
-                "image": {
-                  "url": "",
-                  "alt": "La Diabla — Sazón Digital"
-                },
-                "price": 15,
-                "price_range": null,
-                "qty_label": "Vaso",
-                "is_recommended": true,
-                "is_hidden": false,
-                "category_id": "192a2192-c9b8-4525-bf31-a529e3bbdf7d"
+                "category_id": "cat-bebidas"
               }
             ]
           }

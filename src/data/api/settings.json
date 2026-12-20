@@ -1,20 +1,21 @@
 {
   "data": {
-    "name": "SAZÓN DIGITAL",
-    "phone": "+51 987 654 321",
-    "address": "Av. Principal 123, Lima Metropolitana",
+    "name": "La Casona",
+    "language": "es",
+    "phone": "+51942713879",
+    "address": "Mz. 36-N Lote 7-E Plaza Cívica de Manchay, Huertos de Manchay",
     "geo": {
       "lat": -12.0464,
       "lng": -77.0428
     },
     "whatsapp": {
-      "message_template": "Hola, quisiera ordenar:",
+      "message_template": "Hola, quisiera hacer un pedido: ",
       "contacts": [
         {
           "id": "pedidos",
           "label": "Pedidos",
           "country_code": "51",
-          "number": "987654321",
+          "number": "942713879",
           "description": "Atención y pedidos por delivery",
           "role": "orders",
           "is_primary": true,
@@ -25,45 +26,77 @@
     },
     "timezone": "America/Lima",
     "currency": "PEN",
-    "language": "es",
     "delivery": {
       "enabled": true,
-      "fee": 5,
-      "charge_delivery": true,
-      "zones": []
+      "fee": 0,
+      "zones": [],
+      "charge_delivery": true
     },
     "payment_methods": [
       "efectivo",
+      "tarjeta",
+      "plin",
       "yape"
     ],
-    "max_order_quantity": 20,
+    "max_order_quantity": 10,
     "social_media": {
-      "tiktok": null,
-      "facebook": "https://www.facebook.com/",
-      "instagram": "https://www.instagram.com/"
+      "tiktok": "https://www.tiktok.com/@lacasonarestaurante2",
+      "facebook": "https://www.facebook.com/profile.php?id=100093251413743&sk=photos",
+      "instagram": "https://www.instagram.com/lacasonarestaurante_1?fbclid=IwY2xjawS-1UBleHRuA2FlbQIxMABicmlkETFuMVR4dko0Tnp3bzk0Y3RCc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHuH73AYoOkmbBWSxRSF3x5n8Ngm2NZPSBygtS6TRvbzyUqMwDNzgLoHsNrVg_aem_0qKfe0a3w9aYTgI6IzXlgg",
+      "google_maps": null
     },
-    "google_maps": "https://www.google.com/maps/search/?api=1&query=-12.0464,-77.0428",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=Mz.%2036-N%20Lote%207-E%20Plaza%20C%C3%ADvica%20de%20Manchay%2C%20Huertos%20de%20Manchay",
     "strict_schedule": true,
     "business_hours": {
-      "mon": { "isOpen": true, "open": "11:00", "close": "22:30" },
-      "tue": { "isOpen": true, "open": "11:00", "close": "22:30" },
-      "wed": { "isOpen": true, "open": "11:00", "close": "22:30" },
-      "thu": { "isOpen": true, "open": "11:00", "close": "22:30" },
-      "fri": { "isOpen": true, "open": "11:00", "close": "22:30" },
-      "sat": { "isOpen": true, "open": "10:00", "close": "22:30" },
-      "sun": { "isOpen": true, "open": "11:00", "close": "22:30" }
+      "mon": {
+        "isOpen": true,
+        "open": "12:00",
+        "close": "23:00"
+      },
+      "tue": {
+        "isOpen": true,
+        "open": "12:00",
+        "close": "23:00"
+      },
+      "wed": {
+        "isOpen": true,
+        "open": "12:00",
+        "close": "23:00"
+      },
+      "thu": {
+        "isOpen": true,
+        "open": "12:00",
+        "close": "23:00"
+      },
+      "fri": {
+        "isOpen": true,
+        "open": "12:00",
+        "close": "23:00"
+      },
+      "sat": {
+        "isOpen": true,
+        "open": "12:00",
+        "close": "23:00"
+      },
+      "sun": {
+        "isOpen": true,
+        "open": "11:00",
+        "close": "23:00"
+      }
     },
     "tags": [],
     "seo": {
-      "site_name": "SAZÓN DIGITAL",
-      "title": "Sazón Digital — Tu carta digital en línea",
-      "description": "Tu carta digital en línea: menú, combos, promociones y reservas.",
+      "site_name": "La Casona Manchay",
+      "title": "La Casona Manchay",
+      "description": "Pollería en Manchay: pollos a la brasa, combos, alitas, chifa y cocteles. Pide por WhatsApp.",
       "keywords": [
-        "sushi lima",
-        "delivery sushi",
+        "pollería manchay",
+        "pollo a la brasa",
+        "delivery manchay",
         "carta digital"
       ],
-      "og_image": null
+      "og_image": "https://res.cloudinary.com/dzdlyynhv/image/upload/v1784192688/gallery/u7w7vumjcsxzm3hobrti.jpg",
+      "locale": "es_PE"
     }
   }
 }

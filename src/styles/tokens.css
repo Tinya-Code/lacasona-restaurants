@@ -11,14 +11,14 @@
 
 @theme {
   /* Tipografías */
-  --font-display: 'Noto Sans', system-ui, sans-serif;
-  --font-body: 'Noto Sans', sans-serif;
+  --font-display: "BespokeSerif-Extrabold", system-ui, sans-serif;
+  --font-body:  sans-serif;
   /* Colores base */
-  --color-primary: #dc2626; /* Rojo vibrante, moderno */
-  --color-secondary: #0a0a0a; /* Negro Zinc 950, premium */
+  --color-primary: #F76B02; /* Rojo vibrante, moderno */
+  --color-secondary: #1a1007; /* Negro Zinc 950, premium */
 
   /* Complementario */
-  --color-background: #fafafa; /* Blanco suave para balance */
+  --color-background: #FDE7DD; /* Blanco suave para balance */
   --color-surface: #f4f4f5; /* Gris Zinc 100 para secciones */
 
   /* Acentos */

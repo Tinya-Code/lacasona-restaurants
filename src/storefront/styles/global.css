@@ -2,7 +2,7 @@
 /* Brand fonts + theme tokens live in the APP zone — this import is the seam. */
 @import "../../styles/tokens.css";
 /* You can add global styles to this file, and also import other style files */
-
+@import "../../styles/fonts.css";
 html {
   scroll-behavior: smooth;
 }
