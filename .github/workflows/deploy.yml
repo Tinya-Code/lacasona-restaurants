@@ -34,12 +34,8 @@ jobs:
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
 
-      - name: Build TinaCMS + Astro
+      - name: Build Astro
         run: pnpm build
-        env:
-          TINA_TOKEN: ${{ secrets.TINA_TOKEN }}
-          TINA_CLIENT_ID: ${{ secrets.TINA_CLIENT_ID }}
-          TINA_BRANCH: main
 
       - name: Verify static build
         run: |
