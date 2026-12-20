@@ -8,6 +8,14 @@ on:
     types:
       - publish_content
 
+# One deploy at a time: FTP-Deploy-Action opens a control socket per run, and
+# parallel uploads make it time out. Rapid repository_dispatch bursts collapse
+# to one running run plus the newest pending run (GitHub replaces pending runs
+# in the same group), so the last content change always deploys last.
+concurrency:
+  group: deploy-production
+  cancel-in-progress: false
+
 jobs:
   build-and-deploy:
     runs-on: ubuntu-latest
@@ -50,7 +58,47 @@ jobs:
           echo "..."
           find dist -type f | wc -l
 
+      # The cPanel FTP control socket times out intermittently. Three attempts
+      # with a pause in between (throttled hosts often recover after a wait);
+      # continue-on-error keeps the job alive until the last attempt, which is
+      # the only one allowed to fail the job.
       - name: Deploy ONLY dist to cPanel
+        id: deploy
+        continue-on-error: true
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.0
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ftps
+          port: 21
+          local-dir: ./dist/
+          server-dir: /
+
+      - name: Wait before FTP retry
+        if: steps.deploy.outcome == 'failure'
+        run: sleep 45
+
+      - name: Deploy ONLY dist to cPanel (retry 2)
+        id: deploy2
+        continue-on-error: true
+        if: steps.deploy.outcome == 'failure'
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.0
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ftps
+          port: 21
+          local-dir: ./dist/
+          server-dir: /
+
+      - name: Wait before FTP retry (attempt 3)
+        if: steps.deploy2.outcome == 'failure'
+        run: sleep 45
+
+      - name: Deploy ONLY dist to cPanel (retry 3)
+        if: steps.deploy2.outcome == 'failure'
         uses: SamKirkland/FTP-Deploy-Action@v4.3.0
         with:
           server: ${{ secrets.FTP_SERVER }}
